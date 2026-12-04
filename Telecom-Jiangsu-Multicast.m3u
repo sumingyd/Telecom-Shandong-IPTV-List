@@ -29,6 +29,26 @@ rtp://239.49.1.63:8000
 rtp://239.49.1.67:8000
 #EXTINF:-1 tvg-name="四川卫视4K-SDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视4K.png" group-title="4K频道",四川卫视4K-SDR
 rtp://239.49.1.65:8000
+#EXTINF:-1 tvg-name="天津卫视4K-SDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视4K.png" group-title="4K频道",天津卫视4K-SDR
+rtp://239.49.1.97:8000
+#EXTINF:-1 tvg-name="天津卫视4K-HDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视4K.png" group-title="4K频道",天津卫视4K-HDR
+rtp://239.49.1.98:8000
+#EXTINF:-1 tvg-name="辽宁卫视4K-SDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="4K频道",辽宁卫视4K-SDR
+rtp://239.49.1.99:8000
+#EXTINF:-1 tvg-name="辽宁卫视4K-HDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="4K频道",辽宁卫视4K-HDR
+rtp://239.49.1.100:8000
+#EXTINF:-1 tvg-name="江西卫视4K-SDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="4K频道",江西卫视4K-SDR
+rtp://239.49.1.101:8000
+#EXTINF:-1 tvg-name="江西卫视4K-HDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="4K频道",江西卫视4K-HDR
+rtp://239.49.1.102:8000
+#EXTINF:-1 tvg-name="重庆卫视4K-SDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视4K.png" group-title="4K频道",重庆卫视4K-SDR
+rtp://239.49.1.103:8000
+#EXTINF:-1 tvg-name="重庆卫视4K-HDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视4K.png" group-title="4K频道",重庆卫视4K-HDR
+rtp://239.49.1.104:8000
+#EXTINF:-1 tvg-name="贵州卫视4K-SDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="4K频道",贵州卫视4K-SDR
+rtp://239.49.1.105:8000
+#EXTINF:-1 tvg-name="贵州卫视4K-HDR" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="4K频道",贵州卫视4K-HDR
+rtp://239.49.1.106:8000
 #EXTINF:-1 tvg-name="4K跨年直播1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/纯享4K.png" group-title="4K频道",4K跨年直播1
 rtp://239.49.8.38:8000
 #EXTINF:-1 tvg-name="4K跨年直播2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/纯享4K.png" group-title="4K频道",4K跨年直播2
