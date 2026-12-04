@@ -10,7 +10,7 @@ rtsp://123.147.113.183:554/04000001/01000000004000000000000000000432?
 #EXTINF:-1 tvg-name="深圳卫视4k" tvg-logo="https://gh.proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视.png" group-title="4K频道" ,深圳卫视4k
 rtsp://123.147.113.183:554/04000001/01000000004000000000000000000431?
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://gh.proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="4K频道" ,江苏卫视4K
-rtsp://123.147.113.183:554/04000001/01000000004000000000000000000438
+rtsp://123.147.113.183:554/04000001/01000000004000000000000000000438?
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gh.proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视4K.png" group-title="4K频道" ,山东卫视4K
 rtsp://123.147.113.183:554/04000001/01000000004000000000000000000440?
 #EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://gh.proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视4K.png" group-title="4K频道" ,浙江卫视4K
