@@ -1,193 +1,193 @@
-#EXTM3U x-tvg-url="https://gh.proxy.com/https://raw.githubusercontent.com/sumingyd/xml/main/epg.xml.gz"
-#EXTINF:-1 tvg-name="北京卫视4K(真)" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="4K频道" ,北京卫视4K(真)
+#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/xml/main/epg.xml.gz"
+#EXTINF:-1 tvg-name="北京卫视4K(真)" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="4K频道" ,北京卫视4K(真)
 http://112.86.202.37:8112/JSBC_iptv/C10000435@JSBC
-#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="4K频道" ,北京卫视4K
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="4K频道" ,北京卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000425@JSBC
-#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视4K.png" group-title="4K频道" ,东方卫视4K
+#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视4K.png" group-title="4K频道" ,东方卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000463@JSBC
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视4K.png" group-title="4K频道" ,广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视4K.png" group-title="4K频道" ,广东卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000436@JSBC
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视4K.png" group-title="4K频道" ,深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视4K.png" group-title="4K频道" ,深圳卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000438@JSBC
-#EXTINF:-1 tvg-name="江苏卫视4K(真)" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="4K频道" ,江苏卫视4K(真)
+#EXTINF:-1 tvg-name="江苏卫视4K(真)" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="4K频道" ,江苏卫视4K(真)
 http://112.86.202.37:8112/JSBC_iptv/C10000455@JSBC
-#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="4K频道" ,江苏卫视4K
+#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="4K频道" ,江苏卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000454@JSBC
-#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视4K.png" group-title="4K频道" ,山东卫视4K
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视4K.png" group-title="4K频道" ,山东卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000465@JSBC
-#EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视4K.png" group-title="4K频道" ,浙江卫视4K
+#EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视4K.png" group-title="4K频道" ,浙江卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000457@JSBC
-#EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视4K.png" group-title="4K频道" ,湖南卫视4K
+#EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视4K.png" group-title="4K频道" ,湖南卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000461@JSBC
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视4K.png" group-title="4K频道" ,四川卫视4K
+#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视4K.png" group-title="4K频道" ,四川卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000459@JSBC
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视4K.png" group-title="4K频道" ,重庆卫视4K
+#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视4K.png" group-title="4K频道" ,重庆卫视4K
 http://122.97.211.133:8112/JSBC_iptv/C10000483@JSBC
-#EXTINF:-1 tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视4K.png" group-title="4K频道" ,天津卫视4K
+#EXTINF:-1 tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视4K.png" group-title="4K频道" ,天津卫视4K
 http://122.97.211.133:8112/JSBC_iptv/C10000480@JSBC
-#EXTINF:-1 tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="4K频道" ,辽宁卫视4K
+#EXTINF:-1 tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="4K频道" ,辽宁卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000481@JSBC
-#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="4K频道" ,江西卫视4K
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="4K频道" ,江西卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000482@JSBC
-#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="4K频道" ,贵州卫视4K
+#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="4K频道" ,贵州卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000484@JSBC
-#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV1.png" group-title="央视频道" ,CCTV-1
+#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV1.png" group-title="央视频道" ,CCTV-1
 http://112.86.202.37:8112/JSBC_iptv/C10000037@JSBC
-#EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV2.png" group-title="央视频道" ,CCTV-2
+#EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV2.png" group-title="央视频道" ,CCTV-2
 http://112.86.202.37:8112/JSBC_iptv/C10000038@JSBC
-#EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV3.png" group-title="央视频道" ,CCTV-3
+#EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV3.png" group-title="央视频道" ,CCTV-3
 http://112.86.202.37:8112/JSBC_iptv/C10000220@JSBC
-#EXTINF:-1 tvg-name="CCTV-4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4.png" group-title="央视频道" ,CCTV-4
+#EXTINF:-1 tvg-name="CCTV-4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4.png" group-title="央视频道" ,CCTV-4
 http://112.86.202.37:8112/JSBC_iptv/C10000039@JSBC
-#EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5.png" group-title="央视频道" ,CCTV-5
+#EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5.png" group-title="央视频道" ,CCTV-5
 http://112.86.202.37:8112/JSBC_iptv/C10000221@JSBC
-#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5+.png" group-title="央视频道" ,CCTV-5+
+#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5+.png" group-title="央视频道" ,CCTV-5+
 http://112.86.202.37:8112/JSBC_iptv/C10000040@JSBC
-#EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV6.png" group-title="央视频道" ,CCTV-6
+#EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV6.png" group-title="央视频道" ,CCTV-6
 http://112.86.202.37:8112/JSBC_iptv/C10000222@JSBC
-#EXTINF:-1 tvg-name="CCTV-7" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV7.png" group-title="央视频道" ,CCTV-7
+#EXTINF:-1 tvg-name="CCTV-7" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV7.png" group-title="央视频道" ,CCTV-7
 http://112.86.202.37:8112/JSBC_iptv/C10000403@JSBC
-#EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV8.png" group-title="央视频道" ,CCTV-8
+#EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV8.png" group-title="央视频道" ,CCTV-8
 http://112.86.202.37:8112/JSBC_iptv/C10000223@JSBC
-#EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV9.png" group-title="央视频道" ,CCTV-9
+#EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV9.png" group-title="央视频道" ,CCTV-9
 http://112.86.202.37:8112/JSBC_iptv/C10000042@JSBC
-#EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV10.png" group-title="央视频道" ,CCTV-10
+#EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV10.png" group-title="央视频道" ,CCTV-10
 http://112.86.202.37:8112/JSBC_iptv/C10000119@JSBC
-#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV11.png" group-title="央视频道" ,CCTV-11
+#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV11.png" group-title="央视频道" ,CCTV-11
 http://112.86.202.37:8112/JSBC_iptv/C10000402@JSBC
-#EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV12.png" group-title="央视频道" ,CCTV-12
+#EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV12.png" group-title="央视频道" ,CCTV-12
 http://112.86.202.37:8112/JSBC_iptv/C10000120@JSBC
-#EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV13.png" group-title="央视频道" ,CCTV-13
+#EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV13.png" group-title="央视频道" ,CCTV-13
 http://112.86.202.37:8112/JSBC_iptv/C10000232@JSBC
-#EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV14.png" group-title="央视频道" ,CCTV-14
+#EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV14.png" group-title="央视频道" ,CCTV-14
 http://112.86.202.37:8112/JSBC_iptv/C10000121@JSBC
-#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV15.png" group-title="央视频道" ,CCTV-15
+#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV15.png" group-title="央视频道" ,CCTV-15
 http://112.86.202.37:8112/JSBC_iptv/C10000404@JSBC
-#EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16.png" group-title="央视频道" ,CCTV-16
+#EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16.png" group-title="央视频道" ,CCTV-16
 http://112.86.202.37:8112/JSBC_iptv/C10000193@JSBC
-#EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV17.png" group-title="央视频道" ,CCTV-17
+#EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV17.png" group-title="央视频道" ,CCTV-17
 http://112.86.202.37:8112/JSBC_iptv/C10000041@JSBC
-#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV兵器科技.png" group-title="央视频道" ,CCTV兵器科技
+#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV兵器科技.png" group-title="央视频道" ,CCTV兵器科技
 http://112.86.202.37:8112/JSBC_iptv/C10000207@JSBC
-#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV电视指南.png" group-title="央视频道" ,CCTV电视指南
+#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV电视指南.png" group-title="央视频道" ,CCTV电视指南
 http://112.86.202.37:8112/JSBC_iptv/C10000203@JSBC
-#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云剧场.png" group-title="央视频道" ,CCTV风云剧场
+#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云剧场.png" group-title="央视频道" ,CCTV风云剧场
 http://112.86.202.37:8112/JSBC_iptv/C10000208@JSBC
-#EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云音乐.png" group-title="央视频道" ,CCTV风云音乐
+#EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云音乐.png" group-title="央视频道" ,CCTV风云音乐
 http://112.86.202.37:8112/JSBC_iptv/C10000211@JSBC
-#EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云足球.png" group-title="央视频道" ,CCTV风云足球
+#EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云足球.png" group-title="央视频道" ,CCTV风云足球
 http://112.86.202.37:8112/JSBC_iptv/C10000204@JSBC
-#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV高尔夫网球.png" group-title="央视频道" ,CCTV高尔夫网球
+#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV高尔夫网球.png" group-title="央视频道" ,CCTV高尔夫网球
 http://112.86.202.37:8112/JSBC_iptv/C10000205@JSBC
-#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV怀旧剧场.png" group-title="央视频道" ,CCTV怀旧剧场
+#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV怀旧剧场.png" group-title="央视频道" ,CCTV怀旧剧场
 http://112.86.202.37:8112/JSBC_iptv/C10000210@JSBC
-#EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV女性时尚.png" group-title="央视频道" ,CCTV女性时尚
+#EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV女性时尚.png" group-title="央视频道" ,CCTV女性时尚
 http://112.86.202.37:8112/JSBC_iptv/C10000212@JSBC
-#EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV世界地理.png" group-title="央视频道" ,CCTV世界地理
+#EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV世界地理.png" group-title="央视频道" ,CCTV世界地理
 http://112.86.202.37:8112/JSBC_iptv/C10000206@JSBC
-#EXTINF:-1 tvg-name="CCTV卫生健康" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV卫生健康.png" group-title="央视频道" ,CCTV卫生健康
+#EXTINF:-1 tvg-name="CCTV卫生健康" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV卫生健康.png" group-title="央视频道" ,CCTV卫生健康
 http://112.86.202.37:8112/JSBC_iptv/C10000416@JSBC
-#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV央视台球.png" group-title="央视频道" ,CCTV央视台球
+#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV央视台球.png" group-title="央视频道" ,CCTV央视台球
 http://112.86.202.37:8112/JSBC_iptv/C10000217@JSBC
-#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV央视文化精品.png" group-title="央视频道" ,CCTV央视文化精品
+#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV央视文化精品.png" group-title="央视频道" ,CCTV央视文化精品
 http://112.86.202.37:8112/JSBC_iptv/C10000209@JSBC
-#EXTINF:-1 tvg-name="CETV-1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV1.png" group-title="央视频道" ,CETV-1
+#EXTINF:-1 tvg-name="CETV-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV1.png" group-title="央视频道" ,CETV-1
 http://112.86.202.37:8112/JSBC_iptv/C10000173@JSBC
-#EXTINF:-1 tvg-name="CETV-4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV4.png" group-title="央视频道" ,CETV-4
+#EXTINF:-1 tvg-name="CETV-4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV4.png" group-title="央视频道" ,CETV-4
 http://112.86.202.37:8112/JSBC_iptv/C10000405@JSBC
-#EXTINF:-1 tvg-name="CETV早期教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/早期教育.png" group-title="央视频道" ,CETV早期教育
+#EXTINF:-1 tvg-name="CETV早期教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV%E6%97%A9%E6%9C%9F%E6%95%99%E8%82%B2.png" group-title="央视频道" ,CETV早期教育
 http://112.86.202.37:8112/JSBC_iptv/C10000417@JSBC
-#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN俄语.png" group-title="央视频道" ,CGTN俄语
+#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN俄语.png" group-title="央视频道" ,CGTN俄语
 http://112.86.202.37:8112/JSBC_iptv/C10000233@JSBC
-#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视.png" group-title="卫视频道" ,北京卫视
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视.png" group-title="卫视频道" ,北京卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000046@JSBC
-#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视.png" group-title="卫视频道" ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视.png" group-title="卫视频道" ,东方卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000045@JSBC
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视.png" group-title="卫视频道" ,广东卫视
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视.png" group-title="卫视频道" ,广东卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000047@JSBC
-#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视.png" group-title="卫视频道" ,深圳卫视
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视.png" group-title="卫视频道" ,深圳卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000048@JSBC
-#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视.png" group-title="卫视频道" ,江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视.png" group-title="卫视频道" ,江苏卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000015@JSBC
-#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视.png" group-title="卫视频道" ,山东卫视
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视.png" group-title="卫视频道" ,山东卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000049@JSBC
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视.png" group-title="卫视频道" ,浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视.png" group-title="卫视频道" ,浙江卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000044@JSBC
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视.png" group-title="卫视频道" ,湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视.png" group-title="卫视频道" ,湖南卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000043@JSBC
-#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="卫视频道" ,四川卫视
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="卫视频道" ,四川卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000167@JSBC
-#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽卫视.png" group-title="卫视频道" ,安徽卫视
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽卫视.png" group-title="卫视频道" ,安徽卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000192@JSBC
-#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视.png" group-title="卫视频道" ,重庆卫视
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视.png" group-title="卫视频道" ,重庆卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000053@JSBC
-#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东南卫视.png" group-title="卫视频道" ,东南卫视
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东南卫视.png" group-title="卫视频道" ,东南卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000169@JSBC
-#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/甘肃卫视.png" group-title="卫视频道" ,甘肃卫视
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/甘肃卫视.png" group-title="卫视频道" ,甘肃卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000407@JSBC
-#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广西卫视.png" group-title="卫视频道" ,广西卫视
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广西卫视.png" group-title="卫视频道" ,广西卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000198@JSBC
-#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视.png" group-title="卫视频道" ,贵州卫视
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视.png" group-title="卫视频道" ,贵州卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000171@JSBC
-#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海南卫视.png" group-title="卫视频道" ,海南卫视
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海南卫视.png" group-title="卫视频道" ,海南卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000200@JSBC
-#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/河北卫视.png" group-title="卫视频道" ,河北卫视
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/河北卫视.png" group-title="卫视频道" ,河北卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000172@JSBC
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/河南卫视.png" group-title="卫视频道" ,河南卫视
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/河南卫视.png" group-title="卫视频道" ,河南卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000185@JSBC
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/黑龙江卫视.png" group-title="卫视频道" ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/黑龙江卫视.png" group-title="卫视频道" ,黑龙江卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000050@JSBC
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北卫视.png" group-title="卫视频道" ,湖北卫视
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北卫视.png" group-title="卫视频道" ,湖北卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000051@JSBC
-#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林卫视.png" group-title="卫视频道" ,吉林卫视
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林卫视.png" group-title="卫视频道" ,吉林卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000170@JSBC
-#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视.png" group-title="卫视频道" ,江西卫视
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视.png" group-title="卫视频道" ,江西卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000168@JSBC
-#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视.png" group-title="卫视频道" ,辽宁卫视
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视.png" group-title="卫视频道" ,辽宁卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000141@JSBC
-#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/青海卫视.png" group-title="卫视频道" ,青海卫视
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/青海卫视.png" group-title="卫视频道" ,青海卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000408@JSBC
-#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/三沙卫视.png" group-title="卫视频道" ,三沙卫视
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/三沙卫视.png" group-title="卫视频道" ,三沙卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000410@JSBC
-#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视.png" group-title="卫视频道" ,天津卫视
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视.png" group-title="卫视频道" ,天津卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000052@JSBC
-#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/云南卫视.png" group-title="卫视频道" ,云南卫视
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/云南卫视.png" group-title="卫视频道" ,云南卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000202@JSBC
-#EXTINF:-1 tvg-name="江苏城市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏城市.png" group-title="江苏频道" ,江苏城市
+#EXTINF:-1 tvg-name="江苏城市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏城市.png" group-title="江苏频道" ,江苏城市
 http://112.86.202.37:8112/JSBC_iptv/C10000224@JSBC
-#EXTINF:-1 tvg-name="江苏教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏教育.png" group-title="江苏频道" ,江苏教育
+#EXTINF:-1 tvg-name="江苏教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏教育.png" group-title="江苏频道" ,江苏教育
 http://112.86.202.37:8112/JSBC_iptv/C10000231@JSBC
-#EXTINF:-1 tvg-name="江苏新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏新闻.png" group-title="江苏频道" ,江苏新闻
+#EXTINF:-1 tvg-name="江苏新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏新闻.png" group-title="江苏频道" ,江苏新闻
 http://112.86.202.37:8112/JSBC_iptv/C10000229@JSBC
-#EXTINF:-1 tvg-name="江苏影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏影视.png" group-title="江苏频道" ,江苏影视
+#EXTINF:-1 tvg-name="江苏影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏影视.png" group-title="江苏频道" ,江苏影视
 http://112.86.202.37:8112/JSBC_iptv/C10000227@JSBC
-#EXTINF:-1 tvg-name="江苏综艺" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏综艺.png" group-title="江苏频道" ,江苏综艺
+#EXTINF:-1 tvg-name="江苏综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏综艺.png" group-title="江苏频道" ,江苏综艺
 http://112.86.202.37:8112/JSBC_iptv/C10000225@JSBC
-#EXTINF:-1 tvg-name="江苏国际" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏国际.png" group-title="江苏频道" ,江苏国际
+#EXTINF:-1 tvg-name="江苏国际" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏国际.png" group-title="江苏频道" ,江苏国际
 http://112.86.202.37:8112/JSBC_iptv/C10000470@JSBC
-#EXTINF:-1 tvg-name="江苏体育休闲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏体育休闲.png" group-title="江苏频道" ,江苏体育休闲
+#EXTINF:-1 tvg-name="江苏体育休闲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏体育休闲.png" group-title="江苏频道" ,江苏体育休闲
 http://112.86.202.37:8112/JSBC_iptv/C10000226@JSBC
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金鹰纪实.png" group-title="数字频道" ,金鹰纪实
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金鹰纪实.png" group-title="数字频道" ,金鹰纪实
 http://112.86.202.37:8112/JSBC_iptv/C10000187@JSBC
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金鹰卡通.png" group-title="数字频道" ,金鹰卡通
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金鹰卡通.png" group-title="数字频道" ,金鹰卡通
 http://112.86.202.37:8112/JSBC_iptv/C10000216@JSBC
-#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/快乐垂钓.png" group-title="数字频道" ,快乐垂钓
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/快乐垂钓.png" group-title="数字频道" ,快乐垂钓
 http://112.86.202.37:8112/JSBC_iptv/C10000142@JSBC
-#EXTINF:-1 tvg-name="梨园频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/梨园频道.png" group-title="数字频道" ,梨园频道
+#EXTINF:-1 tvg-name="梨园频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/梨园频道.png" group-title="数字频道" ,梨园频道
 http://112.86.202.37:8112/JSBC_iptv/C10000235@JSBC
-#EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/文物宝库.png" group-title="数字频道" ,文物宝库
+#EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/文物宝库.png" group-title="数字频道" ,文物宝库
 http://112.86.202.37:8112/JSBC_iptv/C10000237@JSBC
-#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/武术世界.png" group-title="数字频道" ,武术世界
+#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/武术世界.png" group-title="数字频道" ,武术世界
 http://112.86.202.37:8112/JSBC_iptv/C10000236@JSBC
-#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方财经.png" group-title="数字频道" ,东方财经
+#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方财经.png" group-title="数字频道" ,东方财经
 http://112.86.202.37:8112/JSBC_iptv/C10000420@JSBC
-#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/优漫卡通.png" group-title="数字频道" ,优漫卡通
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/优漫卡通.png" group-title="数字频道" ,优漫卡通
 http://112.86.202.37:8112/JSBC_iptv/C10000228@JSBC
-#EXTINF:-1 tvg-name="好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/购物/好享购物.png" group-title="数字频道" ,好享购物
+#EXTINF:-1 tvg-name="好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%A5%BD%E4%BA%AB%E8%B4%AD%E7%89%A9.png" group-title="数字频道" ,好享购物
 http://112.86.202.37:8112/JSBC_iptv/C10000230@JSBC
-#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/生活时尚.png" group-title="数字频道" ,生活时尚
+#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/生活时尚.png" group-title="数字频道" ,生活时尚
 http://112.86.202.37:8112/JSBC_iptv/C10000423@JSBC
-#EXTINF:-1 tvg-name="中学生" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中学生.png" group-title="数字频道" ,中学生
+#EXTINF:-1 tvg-name="中学生" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中学生.png" group-title="数字频道" ,中学生
 http://112.86.202.37:8112/JSBC_iptv/C10000471@JSBC
 
 # Generated by ISEP
