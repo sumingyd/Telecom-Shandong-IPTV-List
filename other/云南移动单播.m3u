@@ -1,0 +1,471 @@
+#EXTM3U x-tvg-url="https://gh.proxy.com/https://raw.githubusercontent.com/sumingyd/xml/main/epg.xml.gz"
+#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226398/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226398/1.m3u8
+#EXTINF:-1 tvg-name="CCTV16-4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226317/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV16-4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226317/1.m3u8
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226422/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,北京卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226422/1.m3u8
+#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226428/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,东方卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226428/1.m3u8
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226435/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,广东卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226435/1.m3u8
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226433/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,深圳卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226433/1.m3u8
+#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226439/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,江苏卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226439/1.m3u8
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226441/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,山东卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226441/1.m3u8
+#EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226432/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,浙江卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226432/1.m3u8
+#EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226443/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,湖南卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226443/1.m3u8
+#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226430/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,四川卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226430/1.m3u8
+#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226450/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,重庆卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226450/1.m3u8
+#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226467/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,贵州卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226467/1.m3u8
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226469/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,江西卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226469/1.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226448/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,辽宁卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226448/1.m3u8
+#EXTINF:-1 tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226465/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,天津卫视4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226465/1.m3u8
+#EXTINF:-1 tvg-name="多彩文体4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/多彩文体4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226376/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,多彩文体4K
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226376/1.m3u8
+#EXTINF:-1 tvg-name="4K修复" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/4K修复.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226295/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,4K修复
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226295/1.m3u8
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV1.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225835/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225835/1.m3u8
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV1.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226389/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226389/1.m3u8
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV2.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225833/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV2
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225833/1.m3u8
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV3.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225609/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV3
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225609/1.m3u8
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV3.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226337/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV3
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226337/1.m3u8
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225615/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV4
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225615/1.m3u8
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225607/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV5
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225607/1.m3u8
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226332/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV5
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226332/1.m3u8
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5+.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225893/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV5+
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225893/1.m3u8
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV6.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225605/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV6
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225605/1.m3u8
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV6.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226339/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV6
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226339/1.m3u8
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV7.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225831/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV7
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225831/1.m3u8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV8.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225603/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV8
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225603/1.m3u8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV8.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226334/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV8
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226334/1.m3u8
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV9.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225829/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV9
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225829/1.m3u8
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV10.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225827/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV10
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225827/1.m3u8
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV11.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225591/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV11
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225591/1.m3u8
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV11.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226346/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV11
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226346/1.m3u8
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV11.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226377/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV11
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226377/1.m3u8
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV12.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225825/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV12
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225825/1.m3u8
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV13.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225587/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV13
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225587/1.m3u8
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV13.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226353/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV13
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226353/1.m3u8
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV13.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226362/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV13
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226362/1.m3u8
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV14.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225823/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV14
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225823/1.m3u8
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV15.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225583/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV15
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225583/1.m3u8
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV15.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226381/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV15
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226381/1.m3u8
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226315/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV16
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226315/1.m3u8
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV17.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226037/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV17
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226037/1.m3u8
+#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云剧场.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226401/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV风云剧场
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226401/1.m3u8
+#EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云音乐.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226413/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV风云音乐
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226413/1.m3u8
+#EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV风云足球.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226405/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV风云足球
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226405/1.m3u8
+#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV电视指南.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226384/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV电视指南
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226384/1.m3u8
+#EXTINF:-1 tvg-name="CCTV卫生健康" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV卫生健康.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226417/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV卫生健康
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226417/1.m3u8
+#EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV女性时尚.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226409/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV女性时尚
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226409/1.m3u8
+#EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV世界地理.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226403/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV世界地理
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226403/1.m3u8
+#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV兵器科技.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226386/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV兵器科技
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226386/1.m3u8
+#EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV第一剧场.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226411/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV第一剧场
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226411/1.m3u8
+#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV怀旧剧场.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226388/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV怀旧剧场
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226388/1.m3u8
+#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV央视台球.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226380/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV央视台球
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226380/1.m3u8
+#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV央视台球.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226420/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV央视台球
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226420/1.m3u8
+#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV高尔夫网球.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226382/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV高尔夫网球
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226382/1.m3u8
+#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV央视文化精品.png" group-title="央视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226415/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV央视文化精品
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226415/1.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225861/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,北京卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225861/1.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226153/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,北京卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226153/1.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225857/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,东方卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225857/1.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226051/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,广东卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226051/1.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225851/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,深圳卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225851/1.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225849/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,江苏卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225849/1.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225841/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,山东卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225841/1.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225853/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,浙江卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225853/1.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225847/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,湖南卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225847/1.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225855/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,辽宁卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225855/1.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226121/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,吉林卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226121/1.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225845/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,安徽卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225845/1.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225837/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,湖北卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225837/1.m3u8
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东南卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225917/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,东南卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225917/1.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225911/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,江西卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225911/1.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225843/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,天津卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225843/1.m3u8
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/河北卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226127/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,河北卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226127/1.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山西卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225565/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,山西卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225565/1.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山西卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226406/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,山西卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226406/1.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/黑龙江卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225915/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,黑龙江卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225915/1.m3u8
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/河南卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226115/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,河南卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226115/1.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/陕西卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225563/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,陕西卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225563/1.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/陕西卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226369/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,陕西卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226369/1.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225839/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,重庆卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225839/1.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225859/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,四川卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225859/1.m3u8
+#EXTINF:-1 tvg-name="四川康巴卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/四川/四川康巴卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225993/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,四川康巴卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225993/1.m3u8?$SD
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/云南卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225821/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225821/1.m3u8
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/云南卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225919/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225919/1.m3u8
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/云南卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226324/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226324/1.m3u8
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广西卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226111/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,广西卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226111/1.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225923/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,贵州卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225923/1.m3u8
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海南卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226331/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,海南卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226331/1.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/甘肃卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225661/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,甘肃卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225661/1.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/甘肃卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226408/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,甘肃卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226408/1.m3u8
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/青海卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225677/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,青海卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225677/1.m3u8
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/青海卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226424/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,青海卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226424/1.m3u8
+#EXTINF:-1 tvg-name="青海安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安多卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226159/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,青海安多卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226159/1.m3u8?$SD
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225649/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,内蒙古卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225649/1.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/宁夏卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225559/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,宁夏卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225559/1.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/西藏卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225671/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,西藏卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225671/1.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/新疆卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225645/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,新疆卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225645/1.m3u8
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/兵团卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225647/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,兵团卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225647/1.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/厦门卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226289/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,厦门卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226289/1.m3u8?$SD
+#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/农林卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225887/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,农林卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225887/1.m3u8?$SD
+#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/农林卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225945/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,农林卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225945/1.m3u8?$SD
+#EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/延边卫视.png" group-title="卫视频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226157/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,延边卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226157/1.m3u8?$SD
+#EXTINF:-1 tvg-name="云南都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/云南都市.png" group-title="云南省级" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225819/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南都市
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225819/1.m3u8
+#EXTINF:-1 tvg-name="云南都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/云南都市.png" group-title="云南省级" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226009/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南都市
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226009/1.m3u8
+#EXTINF:-1 tvg-name="云南都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/云南都市.png" group-title="云南省级" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226151/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南都市
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226151/1.m3u8
+#EXTINF:-1 tvg-name="云南影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/云南卫视.png" group-title="云南省级" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225811/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南影视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225811/1.m3u8
+#EXTINF:-1 tvg-name="云南娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/云南娱乐.png" group-title="云南省级" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225813/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南娱乐
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225813/1.m3u8
+#EXTINF:-1 tvg-name="云南康旅" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/云南康旅.png" group-title="云南省级" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225817/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南康旅
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225817/1.m3u8
+#EXTINF:-1 tvg-name="云南澜湄国际" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/云南澜湄国际.png" group-title="云南省级" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225631/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南澜湄国际
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225631/1.m3u8
+#EXTINF:-1 tvg-name="云南移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/云南卫视.png" group-title="云南省级" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225865/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云南移动电视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225865/1.m3u8
+#EXTINF:-1 tvg-name="昆明新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/昆明新闻综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225627/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,昆明新闻综合
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225627/1.m3u8
+#EXTINF:-1 tvg-name="昆明经济生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/昆明经济生活.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225625/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,昆明经济生活
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225625/1.m3u8
+#EXTINF:-1 tvg-name="昆明春城民生" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/昆明春城民生.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225617/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,昆明春城民生
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225617/1.m3u8
+#EXTINF:-1 tvg-name="昆明影视综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/昆明影视综艺.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225619/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,昆明影视综艺
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225619/1.m3u8
+#EXTINF:-1 tvg-name="昆明教育频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南/昆明教育频道.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225985/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,昆明教育频道
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225985/1.m3u8
+#EXTINF:-1 tvg-name="保山" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/保山综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225745/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,保山
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225745/1.m3u8
+#EXTINF:-1 tvg-name="丽江" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225869/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,丽江
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225869/1.m3u8
+#EXTINF:-1 tvg-name="临沧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225799/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,临沧
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225799/1.m3u8
+#EXTINF:-1 tvg-name="德宏" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/德宏综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225727/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,德宏
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225727/1.m3u8
+#EXTINF:-1 tvg-name="怒江" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225735/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,怒江
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225735/1.m3u8
+#EXTINF:-1 tvg-name="临翔" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225787/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,临翔
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225787/1.m3u8
+#EXTINF:-1 tvg-name="云县" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225793/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云县
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225793/1.m3u8
+#EXTINF:-1 tvg-name="云龙" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225979/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,云龙
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225979/1.m3u8
+#EXTINF:-1 tvg-name="兰坪" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225929/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,兰坪
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225929/1.m3u8
+#EXTINF:-1 tvg-name="凤庆" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/凤庆综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225791/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,凤庆
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225791/1.m3u8
+#EXTINF:-1 tvg-name="剑川" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225991/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,剑川
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225991/1.m3u8
+#EXTINF:-1 tvg-name="华坪" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226143/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,华坪
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226143/1.m3u8
+#EXTINF:-1 tvg-name="南涧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225983/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,南涧
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225983/1.m3u8
+#EXTINF:-1 tvg-name="双江" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225771/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,双江
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225771/1.m3u8
+#EXTINF:-1 tvg-name="安宁" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安宁综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226426/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,安宁
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226426/1.m3u8
+#EXTINF:-1 tvg-name="宾川" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/宾川综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225971/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,宾川
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225971/1.m3u8
+#EXTINF:-1 tvg-name="寻甸" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226319/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,寻甸
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226319/1.m3u8
+#EXTINF:-1 tvg-name="嵩明" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226329/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,嵩明
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226329/1.m3u8
+#EXTINF:-1 tvg-name="巍山" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226123/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,巍山
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226123/1.m3u8
+#EXTINF:-1 tvg-name="弥渡" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225981/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,弥渡
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225981/1.m3u8
+#EXTINF:-1 tvg-name="德钦" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/德钦综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225753/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,德钦
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225753/1.m3u8
+#EXTINF:-1 tvg-name="施甸" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226015/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,施甸
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226015/1.m3u8
+#EXTINF:-1 tvg-name="昌宁" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/昌宁综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226007/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,昌宁
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226007/1.m3u8
+#EXTINF:-1 tvg-name="梁河" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225879/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,梁河
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225879/1.m3u8
+#EXTINF:-1 tvg-name="永平" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226005/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,永平
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226005/1.m3u8
+#EXTINF:-1 tvg-name="永德" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225789/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,永德
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225789/1.m3u8
+#EXTINF:-1 tvg-name="永胜" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226043/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,永胜
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226043/1.m3u8
+#EXTINF:-1 tvg-name="沧源" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/沧源综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225927/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,沧源
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225927/1.m3u8
+#EXTINF:-1 tvg-name="泸水" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225931/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,泸水
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225931/1.m3u8
+#EXTINF:-1 tvg-name="洱源" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226125/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,洱源
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226125/1.m3u8
+#EXTINF:-1 tvg-name="漾濞" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226067/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,漾濞
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226067/1.m3u8
+#EXTINF:-1 tvg-name="玉龙" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226049/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,玉龙
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226049/1.m3u8
+#EXTINF:-1 tvg-name="瑞丽" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226117/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,瑞丽
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226117/1.m3u8
+#EXTINF:-1 tvg-name="盈江" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225757/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,盈江
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225757/1.m3u8
+#EXTINF:-1 tvg-name="祥云" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226129/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,祥云
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226129/1.m3u8
+#EXTINF:-1 tvg-name="福贡" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/福贡综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225933/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,福贡
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225933/1.m3u8
+#EXTINF:-1 tvg-name="维西" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225749/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,维西
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225749/1.m3u8
+#EXTINF:-1 tvg-name="耿马" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225795/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,耿马
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225795/1.m3u8
+#EXTINF:-1 tvg-name="腾冲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226011/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,腾冲
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226011/1.m3u8
+#EXTINF:-1 tvg-name="芒市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225761/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,芒市
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225761/1.m3u8
+#EXTINF:-1 tvg-name="贡山" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贡山综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225935/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,贡山
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225935/1.m3u8
+#EXTINF:-1 tvg-name="镇康" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225797/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,镇康
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225797/1.m3u8
+#EXTINF:-1 tvg-name="陇川" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225759/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,陇川
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225759/1.m3u8
+#EXTINF:-1 tvg-name="隆阳" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226041/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,隆阳
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226041/1.m3u8
+#EXTINF:-1 tvg-name="鹤庆" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226055/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,鹤庆
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226055/1.m3u8
+#EXTINF:-1 tvg-name="龙陵" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226013/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,龙陵
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226013/1.m3u8
+#EXTINF:-1 tvg-name="迪庆" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225755/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,迪庆
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225755/1.m3u8
+#EXTINF:-1 tvg-name="大理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/大理综合.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225937/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,大理
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225937/1.m3u8
+#EXTINF:-1 tvg-name="大理市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225977/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,大理市
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225977/1.m3u8
+#EXTINF:-1 tvg-name="迪庆藏语" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/迪庆藏语.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225751/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,迪庆藏语
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225751/1.m3u8
+#EXTINF:-1 tvg-name="香格里拉" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="云南地方" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225747/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,香格里拉
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225747/1.m3u8
+#EXTINF:-1 tvg-name="纪实科教" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/纪实科教.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226373/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,纪实科教
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226373/1.m3u8
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/卡酷少儿.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226410/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,卡酷少儿
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226410/1.m3u8
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/卡酷少儿.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225801/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,卡酷少儿
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225801/1.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金鹰卡通.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225669/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,金鹰卡通
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225669/1.m3u8
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/快乐垂钓.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226297/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,快乐垂钓
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226297/1.m3u8
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金鹰纪实.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225925/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,金鹰纪实
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225925/1.m3u8
+#EXTINF:-1 tvg-name="梨园" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/梨园频道.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226395/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,梨园
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226395/1.m3u8
+#EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/文物宝库.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226372/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,文物宝库
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226372/1.m3u8
+#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/武术世界.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226370/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,武术世界
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226370/1.m3u8
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩篮球.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226321/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,睛彩篮球
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226321/1.m3u8
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩青少.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226457/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,睛彩青少
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226457/1.m3u8
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩竞技.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226323/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,睛彩竞技
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226323/1.m3u8
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩广场舞.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226438/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,睛彩广场舞
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226438/1.m3u8
+#EXTINF:-1 tvg-name="中国天气" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中国天气.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226355/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,中国天气
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226355/1.m3u8?$SD
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/嘉佳卡通.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225889/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,嘉佳卡通
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225889/1.m3u8?$SD
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/优漫卡通.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225885/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,优漫卡通
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225885/1.m3u8?$SD
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/优漫卡通.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225947/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,优漫卡通
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225947/1.m3u8?$SD
+#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/动漫秀场.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226347/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,动漫秀场
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226347/1.m3u8
+#EXTINF:-1 tvg-name="中国交通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中国交通.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226414/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,中国交通
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226414/1.m3u8
+#EXTINF:-1 tvg-name="新视觉" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/新视觉.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226437/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,新视觉
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226437/1.m3u8
+#EXTINF:-1 tvg-name="天元围棋" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/天元围棋.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226396/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,天元围棋
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226396/1.m3u8
+#EXTINF:-1 tvg-name="法治天地" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/法治天地.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226385/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,法治天地
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226385/1.m3u8
+#EXTINF:-1 tvg-name="金色学堂" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金色学堂.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226349/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,金色学堂
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226349/1.m3u8
+#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/生活时尚.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226391/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,生活时尚
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226391/1.m3u8
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/都市剧场.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226393/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,都市剧场
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226393/1.m3u8
+#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/环球奇观.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226392/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,环球奇观
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226392/1.m3u8?$SD
+#EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/环球旅游.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226341/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,环球旅游
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226341/1.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四海钓鱼.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226343/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,四海钓鱼
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226343/1.m3u8
+#EXTINF:-1 tvg-name="中华特产" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中华特产.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226345/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,中华特产
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226345/1.m3u8?$SD
+#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方财经.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226387/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,东方财经
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226387/1.m3u8
+#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/财富天下.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226338/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,财富天下
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226338/1.m3u8
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东教育.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225883/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,山东教育
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225883/1.m3u8
+#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/游戏风云.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226351/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,游戏风云
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226351/1.m3u8
+#EXTINF:-1 tvg-name="国学频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/国学频道.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226394/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,国学频道
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226394/1.m3u8?$SD
+#EXTINF:-1 tvg-name="汽摩" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/汽摩.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226421/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,汽摩
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226421/1.m3u8?$SD
+#EXTINF:-1 tvg-name="书画" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/书画.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226342/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,书画
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226342/1.m3u8?$SD
+#EXTINF:-1 tvg-name="乐游" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/乐游.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226383/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,乐游
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226383/1.m3u8
+#EXTINF:-1 tvg-name="影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/影视解说.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226290/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,影视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226290/1.m3u8
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV1.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226057/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CETV1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226057/1.m3u8
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV2.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226095/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CETV2
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226095/1.m3u8?$SD
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV4.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226335/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CETV4
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226335/1.m3u8
+#EXTINF:-1 tvg-name="早期教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/早期教育.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226390/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,早期教育
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226390/1.m3u8
+#EXTINF:-1 tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/发现之旅.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226419/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,发现之旅
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226419/1.m3u8?$SD
+#EXTINF:-1 tvg-name="老故事" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/老故事.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226340/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,老故事
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226340/1.m3u8?$SD
+#EXTINF:-1 tvg-name="中学生" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中学生.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226366/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,中学生
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226366/1.m3u8?$SD
+#EXTINF:-1 tvg-name="百视通1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/BesTV-4K.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225949/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,百视通1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225949/1.m3u8
+#EXTINF:-1 tvg-name="百视通1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/BesTV-4K.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225951/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,百视通1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225951/1.m3u8
+#EXTINF:-1 tvg-name="百视通1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/BesTV-4K.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225953/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,百视通1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225953/1.m3u8
+#EXTINF:-1 tvg-name="百视通1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/BesTV-4K.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225955/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,百视通1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225955/1.m3u8
+#EXTINF:-1 tvg-name="百视通1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/BesTV-4K.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225959/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,百视通1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225959/1.m3u8
+#EXTINF:-1 tvg-name="百视通1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/BesTV-4K.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225961/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,百视通1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225961/1.m3u8
+#EXTINF:-1 tvg-name="百视通1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/BesTV-4K.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225963/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,百视通1
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225963/1.m3u8
+#EXTINF:-1 tvg-name="百视通2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/BesTV-4K.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221225957/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,百视通2
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225957/1.m3u8
+#EXTINF:-1 tvg-name="七彩云南" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226371/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,七彩云南
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226371/1.m3u8
+#EXTINF:-1 tvg-name="九画面" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226291/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,九画面
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226291/1.m3u8
+#EXTINF:-1 tvg-name="九画面2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226293/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,九画面2
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226293/1.m3u8
+#EXTINF:-1 tvg-name="九画面3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" group-title="数字频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226308/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,九画面3
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226308/1.m3u8
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN.png" group-title="国际频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226109/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CGTN
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226109/1.m3u8
+#EXTINF:-1 tvg-name="CGTN阿语" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN阿语.png" group-title="国际频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226155/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CGTN阿语
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226155/1.m3u8
+#EXTINF:-1 tvg-name="CGTN西语" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN西语.png" group-title="国际频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226147/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CGTN西语
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226147/1.m3u8
+#EXTINF:-1 tvg-name="CGTN法语" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN法语.png" group-title="国际频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226149/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CGTN法语
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226149/1.m3u8
+#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN俄语.png" group-title="国际频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226145/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CGTN俄语
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226145/1.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN纪录.png" group-title="国际频道" catchup="pltv" catchup-days="3" catchup-source="http://hwvod.yn.chinamobile.com/TVOD/88888894/224/3221226113/1.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CGTN纪录
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226113/1.m3u8
+
+# Generated by ISEP
+# Saved at: 2026-12-08 00:11:05
+# GitHub: https://github.com/sumingyd/guangyu
