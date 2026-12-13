@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/xml/main/epg.xml.gz"
 #EXTINF:-1 tvg-name="CCTV-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://dbiptv.sn.chinamobile.com/TVOD/88888890/224/3221226012/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV-4K
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4K.png" group-title="4K频道" catchup="pltv" catchup-days="3" catchup-source="http://dbiptv.sn.chinamobile.com/TVOD/88888893/224/3221227140/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" ,CCTV-4K
