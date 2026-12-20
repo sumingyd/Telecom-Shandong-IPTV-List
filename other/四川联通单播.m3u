@@ -87,7 +87,7 @@ http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227935/index.m3u8
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227421/index.m3u8
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视.png" group-title="卫视频道",江西卫视
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227355/index.m3u8
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
+#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/康巴卫视.png" group-title="卫视频道",康巴卫视
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227629/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视.png" group-title="卫视频道",辽宁卫视
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227345/index.m3u8
@@ -117,7 +117,7 @@ http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227417/index.m3u8
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227417/index.m3u8
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视.png" group-title="卫视频道",天津卫视
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227343/index.m3u8
-#EXTINF:-1 tvg-name="西藏藏语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%A5%BF%E8%97%8F%E8%97%8F%E8%AF%AD.png" group-title="卫视频道",西藏藏语
+#EXTINF:-1 tvg-name="西藏藏语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/西藏藏语.png" group-title="卫视频道",西藏藏语
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227129/index.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/西藏卫视.png" group-title="卫视频道",西藏卫视
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227131/index.m3u8
@@ -137,19 +137,19 @@ http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227984/index.m3u8
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227986/index.m3u8
 #EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CHC影迷电影.png" group-title="CHC频道",CHC影迷电影
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227981/index.m3u8
-#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" group-title="四川省级",四川经济
+#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川经济.png" group-title="四川省级",四川经济
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227415/index.m3u8
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" group-title="四川省级",四川科教
+#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川科教.png" group-title="四川省级",四川科教
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227936/index.m3u8
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" group-title="四川省级",四川乡村
+#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川乡村.png" group-title="四川省级",四川乡村
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227403/index.m3u8
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" group-title="四川省级",四川新闻
+#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川新闻.png" group-title="四川省级",四川新闻
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227411/index.m3u8
-#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="四川省级",四川文化旅游
+#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川文化旅游.png" group-title="四川省级",四川文化旅游
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227413/index.m3u8
-#EXTINF:-1 tvg-name="四川妇女儿童" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E5%A6%87%E5%A5%B3%E5%84%BF%E7%AB%A5.png" group-title="四川省级",四川妇女儿童
+#EXTINF:-1 tvg-name="四川妇女儿童" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川妇女儿童.png" group-title="四川省级",四川妇女儿童
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227405/index.m3u8
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" group-title="四川省级",四川影视文艺
+#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川影视文艺.png" group-title="四川省级",四川影视文艺
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227409/index.m3u8
 #EXTINF:-1 tvg-name="四川星空购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="四川省级",四川星空购物
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227407/index.m3u8
@@ -157,7 +157,7 @@ http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227407/index.m3u8
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227970/index.m3u8
 #EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/纪实科教.png" group-title="数字频道",纪实科教
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228069/index.m3u8
-#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8D%A1%E9%85%B7%E5%8A%A8%E7%94%BB.png" group-title="数字频道",卡酷动画
+#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/卡酷动画.png" group-title="数字频道",卡酷动画
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227189/index.m3u8
 #EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金鹰纪实.png" group-title="数字频道",金鹰纪实
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227371/index.m3u8
@@ -185,39 +185,39 @@ http://sc.rrs.169ol.com/PLTV/88888888/224/3221227499/index.m3u8
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227975/index.m3u8
 #EXTINF:-1 tvg-name="书画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/书画.png" group-title="数字频道",书画
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227982/index.m3u8
-#EXTINF:-1 tvg-name="阿坝藏语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%98%BF%E5%9D%9D%E8%97%8F%E8%AF%AD.png" group-title="四川地方",阿坝藏语频道
+#EXTINF:-1 tvg-name="阿坝藏语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/阿坝藏语.png" group-title="四川地方",阿坝藏语频道
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227563/index.m3u8
-#EXTINF:-1 tvg-name="阿坝新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%98%BF%E5%9D%9D%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",阿坝新闻综合
+#EXTINF:-1 tvg-name="阿坝新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/阿坝新闻综合.png" group-title="四川地方",阿坝新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227561/index.m3u8
-#EXTINF:-1 tvg-name="巴中文旅生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%B7%B4%E4%B8%AD%E6%96%87%E6%97%85%E7%94%9F%E6%B4%BB.png" group-title="四川地方",巴中文旅生活
+#EXTINF:-1 tvg-name="巴中文旅生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/巴中文旅生活.png" group-title="四川地方",巴中文旅生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228088/index.m3u8
 #EXTINF:-1 tvg-name="巴中综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/巴中综合.png" group-title="四川地方",巴中综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227557/index.m3u8
-#EXTINF:-1 tvg-name="成都公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%88%90%E9%83%BD%E5%85%AC%E5%85%B1.png" group-title="四川地方",成都公共
+#EXTINF:-1 tvg-name="成都公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/成都公共.png" group-title="四川地方",成都公共
 http://sc.rrs.169ol.com:80//PLTV/88888888/224/3221227587/index.m3u8
-#EXTINF:-1 tvg-name="成都经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%88%90%E9%83%BD%E7%BB%8F%E6%B5%8E.png" group-title="四川地方",成都经济
+#EXTINF:-1 tvg-name="成都经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/成都经济.png" group-title="四川地方",成都经济
 http://sc.rrs.169ol.com:80//PLTV/88888888/224/3221227949/index.m3u8
 #EXTINF:-1 tvg-name="成都每日购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="四川地方",成都每日购物
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227920/index.m3u8
-#EXTINF:-1 tvg-name="成都少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%88%90%E9%83%BD%E5%B0%91%E5%84%BF.png" group-title="四川地方",成都少儿
+#EXTINF:-1 tvg-name="成都少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/成都少儿.png" group-title="四川地方",成都少儿
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227953/index.m3u8
-#EXTINF:-1 tvg-name="成都少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%88%90%E9%83%BD%E5%B0%91%E5%84%BF.png" group-title="四川地方",成都少儿
+#EXTINF:-1 tvg-name="成都少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/成都少儿.png" group-title="四川地方",成都少儿
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227953/index.m3u8
-#EXTINF:-1 tvg-name="成都生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%88%90%E9%83%BD%E7%94%9F%E6%B4%BB.png" group-title="四川地方",成都生活
+#EXTINF:-1 tvg-name="成都生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/成都生活.png" group-title="四川地方",成都生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227950/index.m3u8
-#EXTINF:-1 tvg-name="成都影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%88%90%E9%83%BD%E5%BD%B1%E8%A7%86.png" group-title="四川地方",成都影视
+#EXTINF:-1 tvg-name="成都影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/成都影视.png" group-title="四川地方",成都影视
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227951/index.m3u8
-#EXTINF:-1 tvg-name="成都综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%88%90%E9%83%BD%E7%BB%BC%E5%90%88.png" group-title="四川地方",成都综合
+#EXTINF:-1 tvg-name="成都综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/成都综合.png" group-title="四川地方",成都综合
 http://sc.rrs.169ol.com:80//PLTV/88888888/224/3221227495/index.m3u8
-#EXTINF:-1 tvg-name="达州文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%BE%BE%E5%B7%9E%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="四川地方",达州文化生活
+#EXTINF:-1 tvg-name="达州文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/达州文化生活.png" group-title="四川地方",达州文化生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228077/index.m3u8
-#EXTINF:-1 tvg-name="达州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%BE%BE%E5%B7%9E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",达州新闻综合
+#EXTINF:-1 tvg-name="达州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/达州新闻综合.png" group-title="四川地方",达州新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227581/index.m3u8
-#EXTINF:-1 tvg-name="德阳文旅科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%BE%B7%E9%98%B3%E6%96%87%E6%97%85%E7%A7%91%E6%95%99.png" group-title="四川地方",德阳文旅科教
+#EXTINF:-1 tvg-name="德阳文旅科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/德阳文旅科教.png" group-title="四川地方",德阳文旅科教
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227555/index.m3u8
-#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%BE%B7%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",德阳新闻综合
+#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/德阳新闻综合.png" group-title="四川地方",德阳新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228079/index.m3u8
-#EXTINF:-1 tvg-name="峨眉电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%B3%A8%E7%9C%89%E7%94%B5%E5%BD%B1.png" group-title="四川地方",峨眉电影
+#EXTINF:-1 tvg-name="峨眉电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/峨眉电影.png" group-title="四川地方",峨眉电影
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227942/index.m3u8
 #EXTINF:-1 tvg-name="甘孜综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/甘孜综合.png" group-title="四川地方",甘孜综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227966/index.m3u8
@@ -227,29 +227,29 @@ http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227549/index.m3u8
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228090/index.m3u8
 #EXTINF:-1 tvg-name="广安新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="四川地方",广安新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227543/index.m3u8
-#EXTINF:-1 tvg-name="广元文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%B9%BF%E5%85%83%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="四川地方",广元文化生活
+#EXTINF:-1 tvg-name="广元文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广元文化生活.png" group-title="四川地方",广元文化生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228081/index.m3u8
-#EXTINF:-1 tvg-name="广元综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%B9%BF%E5%85%83%E7%BB%BC%E5%90%88.png" group-title="四川地方",广元综合
+#EXTINF:-1 tvg-name="广元综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广元综合.png" group-title="四川地方",广元综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227531/index.m3u8
-#EXTINF:-1 tvg-name="乐山文旅生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E4%B9%90%E5%B1%B1%E6%96%87%E6%97%85%E7%94%9F%E6%B4%BB.png" group-title="四川地方",乐山文旅生活
+#EXTINF:-1 tvg-name="乐山文旅生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/乐山文旅生活.png" group-title="四川地方",乐山文旅生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228083/index.m3u8
-#EXTINF:-1 tvg-name="乐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E4%B9%90%E5%B1%B1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",乐山新闻综合
+#EXTINF:-1 tvg-name="乐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/乐山新闻综合.png" group-title="四川地方",乐山新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227537/index.m3u8
-#EXTINF:-1 tvg-name="凉山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%87%89%E5%B1%B1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",凉山新闻综合
+#EXTINF:-1 tvg-name="凉山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/凉山新闻综合.png" group-title="四川地方",凉山新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227551/index.m3u8
-#EXTINF:-1 tvg-name="凉山彝语综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%87%89%E5%B1%B1%E5%BD%9D%E8%AF%AD%E7%BB%BC%E5%90%88.png" group-title="四川地方",凉山彝语综合
+#EXTINF:-1 tvg-name="凉山彝语综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/凉山彝语综合.png" group-title="四川地方",凉山彝语综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227553/index.m3u8
 #EXTINF:-1 tvg-name="泸州科教生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="四川地方",泸州科教生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228092/index.m3u8
 #EXTINF:-1 tvg-name="泸州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="四川地方",泸州新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227529/index.m3u8
-#EXTINF:-1 tvg-name="眉山文旅乡村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%9C%89%E5%B1%B1%E6%96%87%E6%97%85%E4%B9%A1%E6%9D%91.png" group-title="四川地方",眉山文旅乡村
+#EXTINF:-1 tvg-name="眉山文旅乡村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/眉山文旅乡村.png" group-title="四川地方",眉山文旅乡村
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228085/index.m3u8
-#EXTINF:-1 tvg-name="眉山综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%9C%89%E5%B1%B1%E7%BB%BC%E5%90%88.png" group-title="四川地方",眉山综合
+#EXTINF:-1 tvg-name="眉山综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/眉山综合.png" group-title="四川地方",眉山综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227539/index.m3u8
-#EXTINF:-1 tvg-name="绵阳科教生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%BB%B5%E9%98%B3%E7%A7%91%E6%95%99%E7%94%9F%E6%B4%BB.png" group-title="四川地方",绵阳科教生活
+#EXTINF:-1 tvg-name="绵阳科教生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/绵阳科教生活.png" group-title="四川地方",绵阳科教生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228087/index.m3u8
-#EXTINF:-1 tvg-name="绵阳新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%BB%B5%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",绵阳新闻综合
+#EXTINF:-1 tvg-name="绵阳新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/绵阳新闻综合.png" group-title="四川地方",绵阳新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227521/index.m3u8
 #EXTINF:-1 tvg-name="南充科教生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="四川地方",南充科教生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228094/index.m3u8
@@ -259,25 +259,25 @@ http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227805/index.m3u8
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228089/index.m3u8
 #EXTINF:-1 tvg-name="内江综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="四川地方",内江综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227932/index.m3u8
-#EXTINF:-1 tvg-name="攀枝花新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%94%80%E6%9E%9D%E8%8A%B1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",攀枝花新闻综合
+#EXTINF:-1 tvg-name="攀枝花新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/攀枝花新闻综合.png" group-title="四川地方",攀枝花新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228084/index.m3u8
-#EXTINF:-1 tvg-name="攀枝花新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%94%80%E6%9E%9D%E8%8A%B1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",攀枝花新闻综合
+#EXTINF:-1 tvg-name="攀枝花新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/攀枝花新闻综合.png" group-title="四川地方",攀枝花新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227527/index.m3u8
-#EXTINF:-1 tvg-name="遂宁文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%81%82%E5%AE%81%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="四川地方",遂宁文化生活
+#EXTINF:-1 tvg-name="遂宁文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/遂宁文化生活.png" group-title="四川地方",遂宁文化生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228091/index.m3u8
 #EXTINF:-1 tvg-name="遂宁综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/遂宁综合.png" group-title="四川地方",遂宁综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227533/index.m3u8
-#EXTINF:-1 tvg-name="雅安文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%9B%85%E5%AE%89%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="四川地方",雅安文化生活
+#EXTINF:-1 tvg-name="雅安文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/雅安文化生活.png" group-title="四川地方",雅安文化生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228098/index.m3u8
-#EXTINF:-1 tvg-name="雅安新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%9B%85%E5%AE%89%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",雅安新闻综合
+#EXTINF:-1 tvg-name="雅安新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/雅安新闻综合.png" group-title="四川地方",雅安新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228086/index.m3u8
-#EXTINF:-1 tvg-name="宜宾公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%AE%9C%E5%AE%BE%E5%85%AC%E5%85%B1.png" group-title="四川地方",宜宾公共频道
+#EXTINF:-1 tvg-name="宜宾公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/宜宾公共.png" group-title="四川地方",宜宾公共频道
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228093/index.m3u8
-#EXTINF:-1 tvg-name="宜宾新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%AE%9C%E5%AE%BE%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",宜宾新闻综合
+#EXTINF:-1 tvg-name="宜宾新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/宜宾新闻综合.png" group-title="四川地方",宜宾新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227541/index.m3u8
-#EXTINF:-1 tvg-name="资阳新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%B5%84%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="四川地方",资阳新闻综合
+#EXTINF:-1 tvg-name="资阳新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/资阳新闻综合.png" group-title="四川地方",资阳新闻综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227547/index.m3u8
-#EXTINF:-1 tvg-name="自贡文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%87%AA%E8%B4%A1%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="四川地方",自贡文化生活
+#EXTINF:-1 tvg-name="自贡文化生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/自贡文化生活.png" group-title="四川地方",自贡文化生活
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228100/index.m3u8
 #EXTINF:-1 tvg-name="自贡综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/自贡综合.png" group-title="四川地方",自贡综合
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227930/index.m3u8

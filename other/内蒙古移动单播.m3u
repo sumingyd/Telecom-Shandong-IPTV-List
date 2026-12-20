@@ -93,7 +93,7 @@ http://111.56.121.176/050000001888/5000000188800000166/1.m3u8?fmt=ts2hls%24%E3%8
 http://111.56.121.176/050000001888/5000000188800000167/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
 #EXTINF:-1 tvg-name="发现之旅" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/发现之旅.png" group-title="央视频道",发现之旅
 http://111.56.121.176/050000001888/5000000188800000171/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="早期教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%97%A9%E6%9C%9F%E6%95%99%E8%82%B2.png" group-title="央视频道",早期教育
+#EXTINF:-1 tvg-name="早期教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/早期教育.png" group-title="央视频道",早期教育
 http://111.56.121.176/050000001888/5000000188800000165/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="CETV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CETV1.png" group-title="央视频道",中国教育1
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226328/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
@@ -211,7 +211,7 @@ http://kent.dzzkent.top:4022/udp/234.1.3.69:5000
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225968/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/动漫秀场.png" group-title="数字频道",动漫秀场
 http://111.56.121.176/000000001000/5000000011000031113/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
+#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/环球奇观.png" group-title="数字频道",环球奇观
 http://111.56.121.176/050000001888/5000000188800000173/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩竞技.png" group-title="数字频道",睛彩竞技
 http://111.56.121.176/050000001888/5000000188800000106/1.m3u8?fmt=ts2hls
@@ -231,7 +231,7 @@ http://111.56.121.176/050000001888/5000000188800000169/1.m3u8?fmt=ts2hls
 http://111.56.121.176/000000001000/5000000002000019634/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/游戏风云.png" group-title="数字频道",游戏风云
 http://111.56.121.176/000000001000/5000000011000031114/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="上海都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82.png" group-title="数字频道",上海都市
+#EXTINF:-1 tvg-name="上海都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/上海都市.png" group-title="数字频道",上海都市
 http://111.56.121.176/000000001000/5000000010000018926/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方财经.png" group-title="数字频道",东方财经
 http://111.56.121.176/000000001000/5000000007000010003/1.m3u8?fmt=ts2hls
@@ -243,31 +243,31 @@ http://111.56.121.176/000000001000/5000000011000031208/1.m3u8?fmt=ts2hls
 http://111.56.121.176/000000001000/5000000011000031210/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="国学" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV国学.png" group-title="数字频道",国学频道
 http://111.56.121.176/050000001888/5000000188800000170/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="内蒙古蒙语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD.png" group-title="内蒙古省级",内蒙古蒙语
+#EXTINF:-1 tvg-name="内蒙古蒙语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古蒙语.png" group-title="内蒙古省级",内蒙古蒙语
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225705/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="内蒙古蒙语2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD2.png" group-title="内蒙古省级",内蒙古蒙语2
+#EXTINF:-1 tvg-name="内蒙古蒙语2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古蒙语2.png" group-title="内蒙古省级",内蒙古蒙语2
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225876/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" group-title="内蒙古省级",内蒙古文体娱乐
+#EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古文体娱乐.png" group-title="内蒙古省级",内蒙古文体娱乐
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225877/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="内蒙古省级",内蒙古经济生活
+#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古经济生活.png" group-title="内蒙古省级",内蒙古经济生活
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225879/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="内蒙古少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%86%85%E8%92%99%E5%8F%A4%E5%B0%91%E5%84%BF.png" group-title="内蒙古省级",内蒙古少儿频道
+#EXTINF:-1 tvg-name="内蒙古少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古少儿.png" group-title="内蒙古省级",内蒙古少儿频道
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225874/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="内蒙古农牧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" group-title="内蒙古省级",内蒙古农牧频道
+#EXTINF:-1 tvg-name="内蒙古农牧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古农牧.png" group-title="内蒙古省级",内蒙古农牧频道
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225878/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="内蒙古省级",内蒙古新闻综合
+#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古新闻综合.png" group-title="内蒙古省级",内蒙古新闻综合
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225875/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="鄂尔多斯新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="内蒙古地方",鄂尔多斯新闻综合
+#EXTINF:-1 tvg-name="鄂尔多斯新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/鄂尔多斯新闻综合.png" group-title="内蒙古地方",鄂尔多斯新闻综合
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225835/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="鄂尔多斯经济服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E7%BB%8F%E6%B5%8E%E6%9C%8D%E5%8A%A1.png" group-title="内蒙古地方",鄂尔多斯经济服务
+#EXTINF:-1 tvg-name="鄂尔多斯经济服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/鄂尔多斯经济服务.png" group-title="内蒙古地方",鄂尔多斯经济服务
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225836/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="鄂尔多斯蒙语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E8%92%99%E8%AF%AD.png" group-title="内蒙古地方",鄂尔多斯蒙语
+#EXTINF:-1 tvg-name="鄂尔多斯蒙语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/鄂尔多斯蒙语.png" group-title="内蒙古地方",鄂尔多斯蒙语
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225838/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="呼伦贝尔新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="内蒙古地方",呼伦贝尔新闻综合
+#EXTINF:-1 tvg-name="呼伦贝尔新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/呼伦贝尔新闻综合.png" group-title="内蒙古地方",呼伦贝尔新闻综合
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225933/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="呼伦贝尔文化旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="内蒙古地方",呼伦贝尔文化旅游
+#EXTINF:-1 tvg-name="呼伦贝尔文化旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/呼伦贝尔文化旅游.png" group-title="内蒙古地方",呼伦贝尔文化旅游
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225934/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
-#EXTINF:-1 tvg-name="呼伦贝尔生活资讯" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94%E7%94%9F%E6%B4%BB%E8%B5%84%E8%AE%AF.png" group-title="内蒙古地方",呼伦贝尔生活资讯
+#EXTINF:-1 tvg-name="呼伦贝尔生活资讯" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/呼伦贝尔生活资讯.png" group-title="内蒙古地方",呼伦贝尔生活资讯
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225935/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
 #EXTINF:-1 tvg-name="呼和浩特新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古卫视.png" group-title="内蒙古地方",呼和浩特新闻综合
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225814/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
@@ -343,15 +343,15 @@ http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226341/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F
 #EXTINF:-1 tvg-name="丰镇电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古卫视.png" group-title="内蒙古地方",丰镇电视台
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221225871/1.m3u8?fmt=ts2hls%24%E3%80%8E%E5%85%A8%E7%BD%91%E3%80%8F%3E
-#EXTINF:-1 tvg-name="儿童秀场轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%84%BF%E7%AB%A5%E7%A7%80%E5%9C%BA%E8%BD%AE%E6%92%AD%E5%8F%B0.png" group-title="轮播频道",儿童秀场轮播台
+#EXTINF:-1 tvg-name="儿童秀场轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/儿童秀场轮播台.png" group-title="轮播频道",儿童秀场轮播台
 http://111.56.121.176/050000001888/5000000188800000185/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="综艺天地轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%BB%BC%E8%89%BA%E5%A4%A9%E5%9C%B0%E8%BD%AE%E6%92%AD%E5%8F%B0.png" group-title="轮播频道",综艺天地轮播台
+#EXTINF:-1 tvg-name="综艺天地轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/综艺天地轮播台.png" group-title="轮播频道",综艺天地轮播台
 http://111.56.121.176/050000001888/5000000188800000188/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="精彩纪实轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%B2%BE%E5%BD%A9%E7%BA%AA%E5%AE%9E%E8%BD%AE%E6%92%AD%E5%8F%B0.png" group-title="轮播频道",精彩纪实轮播台
+#EXTINF:-1 tvg-name="精彩纪实轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/精彩纪实轮播台.png" group-title="轮播频道",精彩纪实轮播台
 http://111.56.121.176/050000001888/5000000188800000187/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="动作电影轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1%E8%BD%AE%E6%92%AD%E5%8F%B0.png" group-title="轮播频道",动作电影轮播台
+#EXTINF:-1 tvg-name="动作电影轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/动作电影轮播台.png" group-title="轮播频道",动作电影轮播台
 http://111.56.121.176/050000001888/5000000188800000190/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="古装神剧轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8F%A4%E8%A3%85%E7%A5%9E%E5%89%A7%E8%BD%AE%E6%92%AD%E5%8F%B0.png" group-title="轮播频道",古装神剧轮播台
+#EXTINF:-1 tvg-name="古装神剧轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/古装神剧轮播台.png" group-title="轮播频道",古装神剧轮播台
 http://111.56.121.176/050000001888/5000000188800000186/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="情感大剧轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%83%85%E6%84%9F%E5%A4%A7%E5%89%A7%E8%BD%AE%E6%92%AD%E5%8F%B0.png" group-title="轮播频道",情感大剧轮播台
+#EXTINF:-1 tvg-name="情感大剧轮播台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/情感大剧轮播台.png" group-title="轮播频道",情感大剧轮播台
 http://111.56.121.176/050000001888/5000000188800000189/1.m3u8?fmt=ts2hls

@@ -121,25 +121,25 @@ http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/kakukaton/1.m3u8?ch
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/youmankaton/1.m3u8?channel-id=ystenlive&Contentid=youmankaton&livemode=1
 #EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩青少.png" group-title="数字频道",睛彩青少
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/HD-8000k-1080P-quanminrl/1.m3u8?channel-id=ystenlive&Contentid=HD-8000k-1080P-quanminrl&livemode=1
-#EXTINF:-1 tvg-name="热播剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%83%AD%E6%92%AD%E5%89%A7%E5%9C%BA.png" group-title="数字频道",热播剧场
+#EXTINF:-1 tvg-name="热播剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/热播剧场.png" group-title="数字频道",热播剧场
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/xiqumd/1.m3u8?channel-id=ystenlive&Contentid=xiqumd&livemode=1
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东教育.png" group-title="数字频道",山东教育
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/shandongjy/1.m3u8?channel-id=ystenlive&Contentid=shandongjy&livemode=1
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海南卫视.png" group-title="卫视频道",海南卫视
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/lvyoustv/1.m3u8?channel-id=ystenlive&Contentid=lvyoustv&livemode=1
-#EXTINF:-1 tvg-name="康养保健" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%BA%B7%E5%85%BB%E4%BF%9D%E5%81%A5.png" group-title="数字频道",康养保健
+#EXTINF:-1 tvg-name="康养保健" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/康养保健.png" group-title="数字频道",康养保健
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/SD-1500k-576P-jiayougw/1.m3u8?channel-id=ystenlive&Contentid=SD-1500k-576P-jiayougw&livemode=1
-#EXTINF:-1 tvg-name="精品家居" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%B2%BE%E5%93%81%E5%AE%B6%E5%B1%85.png" group-title="数字频道",精品家居
+#EXTINF:-1 tvg-name="精品家居" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/精品家居.png" group-title="数字频道",精品家居
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/SD-1500k-576P-haoxianggw/1.m3u8?channel-id=ystenlive&Contentid=SD-1500k-576P-haoxianggw&livemode=1
-#EXTINF:-1 tvg-name="万人推荐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E4%B8%87%E4%BA%BA%E6%8E%A8%E8%8D%90.png" group-title="数字频道",万人推荐
+#EXTINF:-1 tvg-name="万人推荐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/万人推荐.png" group-title="数字频道",万人推荐
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/HD-4000k-1080P-kuailegw/1.m3u8?channel-id=ystenlive&Contentid=HD-4000k-1080P-kuailegw&livemode=1
-#EXTINF:-1 tvg-name="银发生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%93%B6%E5%8F%91%E7%94%9F%E6%B4%BB.png" group-title="数字频道",银发生活
+#EXTINF:-1 tvg-name="银发生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/银发生活.png" group-title="数字频道",银发生活
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/fengshanggw/1.m3u8?channel-id=ystenlive&Contentid=fengshanggw&livemode=1
-#EXTINF:-1 tvg-name="营养饮食" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%90%A5%E5%85%BB%E9%A5%AE%E9%A3%9F.png" group-title="数字频道",营养饮食
+#EXTINF:-1 tvg-name="营养饮食" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/营养饮食.png" group-title="数字频道",营养饮食
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/SD-1500k-576P-huanqiugw/1.m3u8?channel-id=ystenlive&Contentid=SD-1500k-576P-huanqiugw&livemode=1
-#EXTINF:-1 tvg-name="运动文旅" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%BF%90%E5%8A%A8%E6%96%87%E6%97%85.png" group-title="数字频道",运动文旅
+#EXTINF:-1 tvg-name="运动文旅" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/运动文旅.png" group-title="数字频道",运动文旅
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/HD-4000k-1080P-yanxuangw/1.m3u8?channel-id=ystenlive&Contentid=HD-4000k-1080P-yanxuangw&livemode=1
-#EXTINF:-1 tvg-name="NewTV精品综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NewTV%E7%B2%BE%E5%93%81%E7%BB%BC%E5%90%88.png" group-title="数字频道",NewTV精品综合
+#EXTINF:-1 tvg-name="NewTV精品综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NewTV精品综合.png" group-title="数字频道",NewTV精品综合
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/mingxingdp/1.m3u8?channel-id=ystenlive&Contentid=mingxingdp&livemode=1
 #EXTINF:-1 tvg-name="NewTV爱情喜剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NewTV爱情喜剧.png" group-title="数字频道",NewTV爱情喜剧
 http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/aiqingxj/1.m3u8?channel-id=ystenlive&Contentid=aiqingxj&livemode=1

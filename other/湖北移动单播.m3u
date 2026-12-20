@@ -225,7 +225,7 @@ http://111.48.34.206/000000000000/PLTV/88888888/224/3221230525/1.m3u8
 http://111.48.34.189/000000000000/PLTV/88888888/224/3221230140/1.m3u8
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" group-title="卫视频道",四川卫视
 http://111.48.34.154/000000000000/PLTV/88888888/224/3221229901/1.m3u8
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
+#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/康巴卫视.png" group-title="卫视频道",康巴卫视
 http://111.48.34.154/000000000000/PLTV/88888888/224/3221230555/1.m3u8
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视.png" group-title="卫视频道",天津卫视
 http://111.48.34.146/000000000000/PLTV/88888888/224/3221230458/1.m3u8
@@ -319,9 +319,9 @@ http://111.48.34.152/000000000000/PLTV/88888888/224/3221230619/1.m3u8
 http://111.48.34.188/000000000000/PLTV/88888888/224/3221229718/1.m3u8
 #EXTINF:-1 tvg-name="国学" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV国学.png" group-title="数字频道",国学频道
 http://111.48.34.146/000000000000/PLTV/88888888/224/3221230443/1.m3u8
-#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
+#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/环球奇观.png" group-title="数字频道",环球奇观
 http://111.48.34.146/000000000000/PLTV/88888888/224/3221230392/1.m3u8
-#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
+#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/环球奇观.png" group-title="数字频道",环球奇观
 http://111.48.34.168/000000000000/PLTV/88888888/224/3221229716/1.m3u8
 #EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/嘉佳卡通.png" group-title="数字频道",嘉佳卡通
 http://111.48.34.164/000000000000/PLTV/88888888/224/3221230580/1.m3u8
@@ -371,7 +371,7 @@ http://111.48.34.158/000000000000/PLTV/88888888/224/3221230595/1.m3u8
 http://111.48.34.149/000000000000/PLTV/88888888/224/3221230490/1.m3u8
 #EXTINF:-1 tvg-name="书画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/书画.png" group-title="数字频道",书画
 http://111.48.34.190/000000000000/PLTV/88888888/224/3221230485/1.m3u8
-#EXTINF:-1 tvg-name="五星体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="数字频道",五星体育
+#EXTINF:-1 tvg-name="五星体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/五星体育.png" group-title="数字频道",五星体育
 http://111.48.34.234/000000000000/PLTV/88888888/224/3221230697/1.m3u8
 #EXTINF:-1 tvg-name="老故事" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中央新影老故事.png" group-title="数字频道",老故事
 http://111.48.34.162/000000000000/PLTV/88888888/224/3221230539/1.m3u8
@@ -413,17 +413,17 @@ http://111.48.34.184/000000000000/PLTV/88888888/224/3221230480/1.m3u8
 http://111.48.34.186/000000000000/PLTV/88888888/224/3221229681/1.m3u8
 #EXTINF:-1 tvg-name="CGTN英语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN.png" group-title="国际频道",CGTN英语
 http://111.48.34.178/000000000000/PLTV/88888888/224/3221230396/1.m3u8
-#EXTINF:-1 tvg-name="湖北经视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B9%96%E5%8C%97%E7%BB%8F%E8%A7%86.png" group-title="湖北省级",湖北经视
+#EXTINF:-1 tvg-name="湖北经视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北经视.png" group-title="湖北省级",湖北经视
 http://111.48.34.220/000000000000/PLTV/88888888/224/3221230388/1.m3u8
-#EXTINF:-1 tvg-name="湖北经视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B9%96%E5%8C%97%E7%BB%8F%E8%A7%86.png" group-title="湖北省级",湖北经视
+#EXTINF:-1 tvg-name="湖北经视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北经视.png" group-title="湖北省级",湖北经视
 http://111.48.34.212/000000000000/PLTV/88888888/224/3221229804/1.m3u8
-#EXTINF:-1 tvg-name="湖北垄上" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B9%96%E5%8C%97%E5%9E%84%E4%B8%8A.png" group-title="湖北省级",湖北垄上
+#EXTINF:-1 tvg-name="湖北垄上" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北垄上.png" group-title="湖北省级",湖北垄上
 http://111.48.34.146/000000000000/PLTV/88888888/224/3221230390/1.m3u8
-#EXTINF:-1 tvg-name="湖北垄上" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B9%96%E5%8C%97%E5%9E%84%E4%B8%8A.png" group-title="湖北省级",湖北垄上
+#EXTINF:-1 tvg-name="湖北垄上" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北垄上.png" group-title="湖北省级",湖北垄上
 http://111.48.34.188/000000000000/PLTV/88888888/224/3221229833/1.m3u8
-#EXTINF:-1 tvg-name="湖北综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B9%96%E5%8C%97%E7%BB%BC%E5%90%88.png" group-title="湖北省级",湖北综合
+#EXTINF:-1 tvg-name="湖北综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北综合.png" group-title="湖北省级",湖北综合
 http://111.48.34.146/000000000000/PLTV/88888888/224/3221230439/1.m3u8
-#EXTINF:-1 tvg-name="湖北综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B9%96%E5%8C%97%E7%BB%BC%E5%90%88.png" group-title="湖北省级",湖北综合
+#EXTINF:-1 tvg-name="湖北综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北综合.png" group-title="湖北省级",湖北综合
 http://111.48.34.232/000000000000/PLTV/88888888/224/3221229806/1.m3u8
 #EXTINF:-1 tvg-name="黄冈生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北卫视.png" group-title="湖北地方",黄冈生活
 http://111.48.34.190/000000000000/PLTV/88888888/224/3221230566/1.m3u8

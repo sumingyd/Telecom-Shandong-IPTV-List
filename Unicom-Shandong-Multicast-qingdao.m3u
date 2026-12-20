@@ -57,7 +57,7 @@ http://192.168.9.1:20231/rtp/239.253.254.200:8000?fcc=124.132.240.66:15970
 http://192.168.9.1:20231/rtp/239.253.254.61:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="广东卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视4K.png" , 广东卫视4K
 http://192.168.9.1:20231/rtp/239.253.254.108:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="爱上4K测试体验" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%88%B1%E4%B8%8A4K%E6%B5%8B%E8%AF%95%E4%BD%93%E9%AA%8C.png" , 爱上4K测试体验
+#EXTINF:-1 tvg-name="爱上4K测试体验" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/爱上4K测试体验.png" , 爱上4K测试体验
 http://192.168.9.1:20231/rtp/239.253.254.102:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东卫视" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视.png" , 山东卫视
 http://192.168.9.1:20231/rtp/239.253.254.78:8000?fcc=124.132.240.66:15970
@@ -265,7 +265,7 @@ http://192.168.9.1:20231/rtp/239.253.254.205:8000?fcc=124.132.240.66:15970
 http://192.168.9.1:20231/rtp/239.253.254.211:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="武侠剧场" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV武侠剧场.png" , 武侠剧场
 http://192.168.9.1:20231/rtp/239.253.254.212:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="热播剧场" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%83%AD%E6%92%AD%E5%89%A7%E5%9C%BA.png" , 热播剧场
+#EXTINF:-1 tvg-name="热播剧场" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/热播剧场.png" , 热播剧场
 http://192.168.9.1:20231/rtp/239.253.254.125:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="红色影院" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV红色影院.png" , 红色影院
 http://192.168.9.1:20231/rtp/239.253.254.209:8000?fcc=124.132.240.66:15970
@@ -277,7 +277,7 @@ http://192.168.9.1:20231/rtp/239.253.254.220:8000?fcc=124.132.240.66:15970
 http://192.168.9.1:20231/rtp/239.253.254.221:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="足球" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV足球.png" , 足球
 http://192.168.9.1:20231/rtp/239.253.254.204:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="军事" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%86%9B%E4%BA%8B.png" , 军事
+#EXTINF:-1 tvg-name="军事" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/军事.png" , 军事
 http://192.168.9.1:20231/rtp/239.253.254.207:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="地理" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV地理.png" , 地理
 http://192.168.9.1:20231/rtp/239.253.254.208:8000?fcc=124.132.240.66:15970
@@ -301,7 +301,7 @@ http://192.168.9.1:20231/rtp/239.253.254.223:8000?fcc=124.132.240.66:15970
 http://192.168.9.1:20231/rtp/239.253.254.224:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="解密" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV解密.png" , 解密
 http://192.168.9.1:20231/rtp/239.253.254.226:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="武术" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%AD%A6%E6%9C%AF.png" , 武术
+#EXTINF:-1 tvg-name="武术" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/武术.png" , 武术
 http://192.168.9.1:20231/rtp/239.253.254.227:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="美妆" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV美妆.png" , 美妆
 http://192.168.9.1:20231/rtp/239.253.254.228:8000?fcc=124.132.240.66:15970

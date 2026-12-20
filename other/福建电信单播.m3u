@@ -79,7 +79,7 @@ http://27.148.240.185/PLTV/88888888/224/3221226732/1.m3u8
 http://27.148.240.185/PLTV/88888888/224/3221226920/1.m3u8
 #EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/福建少儿.png" group-title="福建频道",福建少儿
 http://27.148.240.185/PLTV/88888888/224/3221226738/1.m3u8
-#EXTINF:-1 tvg-name="福建文体" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%A6%8F%E5%BB%BA%E6%96%87%E4%BD%93.png" group-title="福建频道",福建文体
+#EXTINF:-1 tvg-name="福建文体" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/福建文体.png" group-title="福建频道",福建文体
 http://27.148.240.185/PLTV/88888888/224/3221226749/1.m3u8
 #EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/福建新闻.png" group-title="福建频道",福建新闻
 http://27.148.240.185/PLTV/88888888/224/3221226736/1.m3u8
@@ -87,13 +87,13 @@ http://27.148.240.185/PLTV/88888888/224/3221226736/1.m3u8
 http://27.148.240.185/PLTV/88888888/224/3221226722/1.m3u8
 #EXTINF:-1 tvg-name="福建综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/福建综合.png" group-title="福建频道",福建综合
 http://27.148.240.185/PLTV/88888888/224/3221226745/1.m3u8
-#EXTINF:-1 tvg-name="福建乡村公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%A6%8F%E5%BB%BA%E4%B9%A1%E6%9D%91%E5%85%AC%E5%85%B1.png" group-title="福建频道",福建乡村公共
+#EXTINF:-1 tvg-name="福建乡村公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/福建乡村公共.png" group-title="福建频道",福建乡村公共
 http://27.148.240.185/PLTV/88888888/224/3221226928/1.m3u8
 #EXTINF:-1 tvg-name="福建旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/福建旅游.png" group-title="福建频道",福建旅游
 http://27.148.240.185/PLTV/88888888/224/3221226854/1.m3u8
-#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" group-title="福建频道",福建教育
+#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/福建教育.png" group-title="福建频道",福建教育
 http://27.148.240.185/PLTV/88888888/224/3221226884/1.m3u8
-#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="福建频道",海峡卫视
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海峡卫视.png" group-title="福建频道",海峡卫视
 http://27.148.240.185/PLTV/88888888/224/3221226748/1.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽卫视.png" group-title="卫视频道",安徽卫视
 http://27.148.240.185/PLTV/88888888/224/3221227301/1.m3u8
@@ -175,13 +175,13 @@ http://27.148.240.185/PLTV/88888888/224/3221227226/1.m3u8
 http://27.148.240.185/PLTV/88888888/224/3221226980/1.m3u8
 #EXTINF:-1 tvg-name="凤凰资讯台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/凤凰资讯.png" group-title="港澳台频道",凤凰资讯台
 http://27.148.240.185/PLTV/88888888/224/3221226929/1.m3u8
-#EXTINF:-1 tvg-name="华数电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8D%8E%E6%95%B0%E7%94%B5%E5%BD%B1.png" group-title="华数频道",华数电影
+#EXTINF:-1 tvg-name="华数电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/华数电影.png" group-title="华数频道",华数电影
 http://27.148.240.185/PLTV/88888888/224/3221226758/1.m3u8
-#EXTINF:-1 tvg-name="华数电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8D%8E%E6%95%B0%E7%94%B5%E5%BD%B1.png" group-title="华数频道",华数电影
+#EXTINF:-1 tvg-name="华数电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/华数电影.png" group-title="华数频道",华数电影
 http://27.148.240.185/PLTV/88888888/224/3221227132/1.m3u8
-#EXTINF:-1 tvg-name="华数电视剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8D%8E%E6%95%B0%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="华数频道",华数电视剧
+#EXTINF:-1 tvg-name="华数电视剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/华数电视剧.png" group-title="华数频道",华数电视剧
 http://27.148.240.185/PLTV/88888888/224/3221226772/1.m3u8
-#EXTINF:-1 tvg-name="华数老电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8D%8E%E6%95%B0%E8%80%81%E7%94%B5%E5%BD%B1.png" group-title="华数频道",华数老电影
+#EXTINF:-1 tvg-name="华数老电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/华数老电影.png" group-title="华数频道",华数老电影
 http://27.148.240.185/PLTV/88888888/224/3221226892/1.m3u8
 #EXTINF:-1 tvg-name="BesTV" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/BESTV4K.png" group-title="BesTV频道",BesTV
 http://27.148.240.185/PLTV/88888888/224/3221227005/1.m3u8
@@ -209,9 +209,9 @@ http://27.148.240.185/PLTV/88888888/224/3221227340/1.m3u8
 http://27.148.240.185/PLTV/88888888/224/3221226890/1.m3u8
 #EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/卡酷少儿.png" group-title="数字频道",卡酷少儿
 http://27.148.240.185/PLTV/88888888/224/3221226916/1.m3u8
-#EXTINF:-1 tvg-name="家有购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%AE%B6%E6%9C%89%E8%B4%AD%E7%89%A9.png" group-title="数字频道",家有购物
+#EXTINF:-1 tvg-name="家有购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/家有购物.png" group-title="数字频道",家有购物
 http://27.148.240.185/PLTV/88888888/224/3221226853/1.m3u8
-#EXTINF:-1 tvg-name="健身频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%81%A5%E8%BA%AB%E9%A2%91%E9%81%93.png" group-title="数字频道",健身频道
+#EXTINF:-1 tvg-name="健身频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/健身频道.png" group-title="数字频道",健身频道
 http://27.148.240.185/PLTV/88888888/224/3221226845/1.m3u8
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN.png" group-title="国际频道",CGTN
 http://27.148.240.185/PLTV/88888888/224/3221226822/1.m3u8

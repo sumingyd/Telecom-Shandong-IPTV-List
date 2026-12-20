@@ -183,13 +183,13 @@ rtsp://139.215.98.88/PLTV/88888888/224/3221226035/100001000000000600000000152422
 rtsp://139.215.98.88/PLTV/88888888/224/3221226037/10000100000000060000000015242275_0.smil
 #EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩广场舞.png" group-title="咪咕频道",睛彩广场舞
 rtsp://139.215.98.88/PLTV/88888888/224/3221226039/10000100000000060000000015242276_0.smil
-#EXTINF:-1 tvg-name="吉林都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%90%89%E6%9E%97%E9%83%BD%E5%B8%82.png" group-title="吉林省级",吉林都市
+#EXTINF:-1 tvg-name="吉林都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林都市.png" group-title="吉林省级",吉林都市
 rtsp://139.215.98.88/PLTV/88888888/224/3221225795/10000100000000060000000014254371_0.smil
-#EXTINF:-1 tvg-name="吉林乡村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%90%89%E6%9E%97%E4%B9%A1%E6%9D%91.png" group-title="吉林省级",吉林乡村
+#EXTINF:-1 tvg-name="吉林乡村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林乡村.png" group-title="吉林省级",吉林乡村
 rtsp://139.215.98.88/PLTV/88888888/224/3221226015/10000100000000060000000015242250_0.smil
-#EXTINF:-1 tvg-name="吉林影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%90%89%E6%9E%97%E5%BD%B1%E8%A7%86.png" group-title="吉林省级",吉林影视
+#EXTINF:-1 tvg-name="吉林影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林影视.png" group-title="吉林省级",吉林影视
 rtsp://139.215.98.88/PLTV/88888888/224/3221225852/10000100000000060000000015242246_0.smil
-#EXTINF:-1 tvg-name="吉林综艺文化" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%90%89%E6%9E%97%E7%BB%BC%E8%89%BA%E6%96%87%E5%8C%96.png" group-title="吉林省级",综艺文化
+#EXTINF:-1 tvg-name="吉林综艺文化" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林综艺文化.png" group-title="吉林省级",综艺文化
 rtsp://139.215.98.88/PLTV/88888888/224/3221226029/10000100000000060000000015242271_0.smil
 #EXTINF:-1 tvg-name="吉林教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林卫视.png" group-title="吉林省级",吉林教育
 rtsp://139.215.98.88/PLTV/88888888/224/3221225846/10000100000000060000000015213097_0.smil
@@ -197,7 +197,7 @@ rtsp://139.215.98.88/PLTV/88888888/224/3221225846/100001000000000600000000152130
 rtsp://139.215.98.88/PLTV/88888888/224/3221225832/10000100000000060000000015046808_0.smil
 #EXTINF:-1 tvg-name="吉林综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林卫视.png" group-title="吉林省级",吉林综艺
 rtsp://139.215.98.88/PLTV/88888888/224/3221225535/10000100000000060000000000030269_0.smil
-#EXTINF:-1 tvg-name="长影频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E9%95%BF%E5%BD%B1%E9%A2%91%E9%81%93.png" group-title="吉林省级",长影频道
+#EXTINF:-1 tvg-name="长影频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/长影频道.png" group-title="吉林省级",长影频道
 rtsp://139.215.98.88/PLTV/88888888/224/3221225848/10000100000000060000000015213098_0.smil
 #EXTINF:-1 tvg-name="纪实科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/纪实科教.png" group-title="数字频道",纪实科教
 rtsp://139.215.98.88/PLTV/88888888/224/3221225508/10000100000000060000000000029576_0.smil
@@ -213,9 +213,9 @@ rtsp://139.215.98.88/PLTV/88888888/224/3221225741/100001000000000600000000142537
 rtsp://139.215.98.88/PLTV/88888888/224/3221226219/10000100000000060000000015948521_0.smil
 #EXTINF:-1 tvg-name="法治天地" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/法治天地.png" group-title="数字频道",法治天地
 rtsp://139.215.98.88/PLTV/88888888/224/3221225880/10000100000000060000000015948516_0.smil
-#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
+#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/环球奇观.png" group-title="数字频道",环球奇观
 rtsp://139.215.98.88/PLTV/88888888/224/3221225749/10000100000000060000000014254004_0.smil
-#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
+#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/环球奇观.png" group-title="数字频道",环球奇观
 rtsp://139.215.98.88/PLTV/88888888/224/3221225892/10000100000000060000000016312812_0.smil
 #EXTINF:-1 tvg-name="金色学堂" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金色学堂.png" group-title="数字频道",金色学堂
 rtsp://139.215.98.88/PLTV/88888888/224/3221226221/10000100000000060000000015948519_0.smil

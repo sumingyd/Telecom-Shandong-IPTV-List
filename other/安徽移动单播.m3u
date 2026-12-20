@@ -213,11 +213,11 @@ http://120.210.193.151:8006/120000001002/XMTah_gghd/index.m3u8
 http://120.210.193.151:8006/120000001002/XMTahgj/index.m3u8
 #EXTINF:-1 tvg-name="安徽影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽影视.png" group-title="安徽省级",安徽影视
 http://120.210.193.151:8006/120000001002/XMTah_yshd/index.m3u8
-#EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="安徽省级",安徽经济生活
+#EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽经济生活.png" group-title="安徽省级",安徽经济生活
 http://120.210.193.151:8006/120000001002/XMTah_jjhd/index.m3u8
-#EXTINF:-1 tvg-name="安徽农业科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%AE%89%E5%BE%BD%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png" group-title="安徽省级",安徽农业科教
+#EXTINF:-1 tvg-name="安徽农业科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽农业科教.png" group-title="安徽省级",安徽农业科教
 http://120.210.193.151:8006/120000001002/XMTah_kjhd/index.m3u8
-#EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="安徽省级",安徽综艺体育
+#EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽综艺体育.png" group-title="安徽省级",安徽综艺体育
 http://120.210.193.151:8006/120000001002/XMTah_zyhd/index.m3u8
 #EXTINF:-1 tvg-name="安庆经济生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽卫视.png" group-title="安徽地方",安庆经济生活
 http://120.210.193.151:8006/120000001002/XMTaqjjsh/1.m3u8
@@ -393,13 +393,13 @@ http://120.210.193.151:8006/120000001002/XMTwushu/1.m3u8
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dfcjhd8m/index.m3u8
 #EXTINF:-1 tvg-name="法治天地" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/法治天地.png" group-title="数字频道",法治天地
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/fztd8m/index.m3u8
-#EXTINF:-1 tvg-name="海豚健康" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B5%B7%E8%B1%9A%E5%81%A5%E5%BA%B7.png" group-title="数字频道",海豚健康
+#EXTINF:-1 tvg-name="海豚健康" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海豚健康.png" group-title="数字频道",海豚健康
 http://120.210.193.151:8006/120000001002/XMThtjk/1.m3u8
-#EXTINF:-1 tvg-name="海豚生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B5%B7%E8%B1%9A%E7%94%9F%E6%B4%BB.png" group-title="数字频道",海豚生活
+#EXTINF:-1 tvg-name="海豚生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海豚生活.png" group-title="数字频道",海豚生活
 http://120.210.193.151:8006/120000001002/XMThtsh/index.m3u8
-#EXTINF:-1 tvg-name="海豚少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B5%B7%E8%B1%9A%E5%B0%91%E5%84%BF.png" group-title="数字频道",海豚少儿
+#EXTINF:-1 tvg-name="海豚少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海豚少儿.png" group-title="数字频道",海豚少儿
 http://120.210.193.151:8006/120000001002/XMThtse/1.m3u8
-#EXTINF:-1 tvg-name="海豚影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E6%B5%B7%E8%B1%9A%E5%BD%B1%E8%A7%86.png" group-title="数字频道",海豚影视
+#EXTINF:-1 tvg-name="海豚影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海豚影视.png" group-title="数字频道",海豚影视
 http://120.210.193.151:8006/120000001002/XMThtys/1.m3u8
 #EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩竞技.png" group-title="数字频道",睛彩竞技
 http://120.210.193.151:8006/000000001001/3000000020000011528/3000000020000011528.m3u8
@@ -411,15 +411,15 @@ http://120.210.193.151:8006/000000001001/3000000020000031315/3000000020000031315
 http://120.210.193.151:8006/120000000058/GITV-AH-4/GITV-AH-4.m3u8
 #EXTINF:-1 tvg-name="旅行记录" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/iHOT爱旅行.png" group-title="数字频道",旅行记录
 http://120.210.193.151:8006/120000000058/GITV-AH-29/GITV-AH-29.m3u8
-#EXTINF:-1 tvg-name="精彩影院" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E7%B2%BE%E5%BD%A9%E5%BD%B1%E9%99%A2.png" group-title="数字频道",精彩影院
+#EXTINF:-1 tvg-name="精彩影院" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/精彩影院.png" group-title="数字频道",精彩影院
 http://120.210.193.151:8006/120000000058/GITV-AH-10/GITV-AH-10.m3u8
-#EXTINF:-1 tvg-name="历史解密" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8E%86%E5%8F%B2%E8%A7%A3%E5%AF%86.png" group-title="数字频道",历史解密
+#EXTINF:-1 tvg-name="历史解密" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/历史解密.png" group-title="数字频道",历史解密
 http://120.210.193.151:8006/120000000058/GITV-AH-24/GITV-AH-24.m3u8
-#EXTINF:-1 tvg-name="名人传记" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%90%8D%E4%BA%BA%E4%BC%A0%E8%AE%B0.png" group-title="数字频道",名人传记
+#EXTINF:-1 tvg-name="名人传记" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/名人传记.png" group-title="数字频道",名人传记
 http://120.210.193.151:8006/120000000058/GITV-AH-28/GITV-AH-28.m3u8
-#EXTINF:-1 tvg-name="舌尖美食" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%88%8C%E5%B0%96%E7%BE%8E%E9%A3%9F.png" group-title="数字频道",舌尖美食
+#EXTINF:-1 tvg-name="舌尖美食" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/舌尖美食.png" group-title="数字频道",舌尖美食
 http://120.210.193.151:8006/120000000058/GITV-AH-25/GITV-AH-25.m3u8
-#EXTINF:-1 tvg-name="七彩戏剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E4%B8%83%E5%BD%A9%E6%88%8F%E5%89%A7.png" group-title="数字频道",七彩戏剧
+#EXTINF:-1 tvg-name="七彩戏剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/七彩戏剧.png" group-title="数字频道",七彩戏剧
 http://120.210.193.151:8006/120000001002/XMTqcxj/1.m3u8
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/生活时尚.png" group-title="数字频道",生活时尚
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/shss8m/index.m3u8
@@ -429,13 +429,13 @@ http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/yxfy8m/ind
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/jingsepd8m/index.m3u8
 #EXTINF:-1 tvg-name="中国交通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中国交通.png" group-title="数字频道",中国交通
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/ah_zgjt/index.m3u8
-#EXTINF:-1 tvg-name="自然纪实" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E8%87%AA%E7%84%B6%E7%BA%AA%E5%AE%9E.png" group-title="数字频道",自然纪实
+#EXTINF:-1 tvg-name="自然纪实" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/自然纪实.png" group-title="数字频道",自然纪实
 http://120.210.193.151:8006/120000000058/GITV-AH-27/GITV-AH-27.m3u8
 #EXTINF:-1 tvg-name="足球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV足球.png" group-title="数字频道",足球频道
 http://120.210.193.151:8006/120000001002/XMTzqpd/index.m3u8
-#EXTINF:-1 tvg-name="家有购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%AE%B6%E6%9C%89%E8%B4%AD%E7%89%A9.png" group-title="数字频道",家有购物
+#EXTINF:-1 tvg-name="家有购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/家有购物.png" group-title="数字频道",家有购物
 http://120.210.193.151:8006/120000001001/wlds:8080/ysten-business/live/SD-1500k-576P-jiayougw/1.m3u8
 #EXTINF:-1 tvg-name="东方购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方购物.png" group-title="数字频道",东方购物
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dfgwsxhd8m/index.m3u8
-#EXTINF:-1 tvg-name="优购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E4%BC%98%E8%B4%AD%E7%89%A9.png" group-title="数字频道",优购物
+#EXTINF:-1 tvg-name="优购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/优购物.png" group-title="数字频道",优购物
 http://120.210.193.151:8006/120000001001/wlds:8080/ysten-business/live/HD-4000k-1080P-yougw/index.m3u8

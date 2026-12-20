@@ -119,25 +119,25 @@ http://live2.rxip.sc96655.com/live/wqCHCdzdyH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S
 http://live2.rxip.sc96655.com/live/jbtygqCHCjtyyH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 #EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CHC影迷电影.png" http-user-agent="VLC/1.0" group-title="电影频道",CHC影迷电影
 http://live2.rxip.sc96655.com/live/lnwsCHC-HDH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" http-user-agent="VLC/1.0" group-title="四川省级",四川经济
+#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川经济.png" http-user-agent="VLC/1.0" group-title="四川省级",四川经济
 http://live2.rxip.sc96655.com/live/SCTV-3-H265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" http-user-agent="VLC/1.0" group-title="四川省级",四川科教
+#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川科教.png" http-user-agent="VLC/1.0" group-title="四川省级",四川科教
 http://live2.rxip.sc96655.com/live/SCTV-ggSCTV-8_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" http-user-agent="VLC/1.0" group-title="四川省级",四川乡村
+#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川乡村.png" http-user-agent="VLC/1.0" group-title="四川省级",四川乡村
 http://live2.rxip.sc96655.com/live/SCTV-kjSCTV-9-_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" http-user-agent="VLC/1.0" group-title="四川省级",四川新闻
+#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川新闻.png" http-user-agent="VLC/1.0" group-title="四川省级",四川新闻
 http://live2.rxip.sc96655.com/live/SCTV-4H265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" http-user-agent="VLC/1.0" group-title="四川省级",四川文化旅游
+#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川文化旅游.png" http-user-agent="VLC/1.0" group-title="四川省级",四川文化旅游
 http://live2.rxip.sc96655.com/live/SCTV-2-H265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" http-user-agent="VLC/1.0" group-title="四川省级",四川影视文艺
+#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川影视文艺.png" http-user-agent="VLC/1.0" group-title="四川省级",四川影视文艺
 http://live2.rxip.sc96655.com/live/SCTV-5-scysH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川康巴卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" http-user-agent="VLC/1.0" group-title="四川省级",四川康巴卫视
+#EXTINF:-1 tvg-name="四川康巴卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川康巴卫视.png" http-user-agent="VLC/1.0" group-title="四川省级",四川康巴卫视
 http://live2.rxip.sc96655.com/live/kbwsH264_2000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川峨眉电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E5%B3%A8%E7%9C%89%E7%94%B5%E5%BD%B1.png" http-user-agent="VLC/1.0" group-title="四川省级",四川峨眉电影
+#EXTINF:-1 tvg-name="四川峨眉电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川峨眉电影.png" http-user-agent="VLC/1.0" group-title="四川省级",四川峨眉电影
 http://live2.rxip.sc96655.com/live/emdygqH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川妇女儿童" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E5%A6%87%E5%A5%B3%E5%84%BF%E7%AB%A5.png" http-user-agent="VLC/1.0" group-title="四川省级",四川妇女儿童
+#EXTINF:-1 tvg-name="四川妇女儿童" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川妇女儿童.png" http-user-agent="VLC/1.0" group-title="四川省级",四川妇女儿童
 http://live2.rxip.sc96655.com/live/SCTV-7-_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="四川精品导视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%9B%9B%E5%B7%9D%E7%B2%BE%E5%93%81%E5%AF%BC%E8%A7%86.png" http-user-agent="VLC/1.0" group-title="四川省级",四川精品导视
+#EXTINF:-1 tvg-name="四川精品导视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川精品导视.png" http-user-agent="VLC/1.0" group-title="四川省级",四川精品导视
 http://live2.rxip.sc96655.com/live/jpdsH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 #EXTINF:-1 tvg-name="中国天气" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中国天气.png" http-user-agent="VLC/1.0" group-title="数字频道",中国天气
 http://live2.rxip.sc96655.com/live/zgqx_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
@@ -161,7 +161,7 @@ http://live2.rxip.sc96655.com/live/jykt_2000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 http://live2.rxip.sc96655.com/live/ly_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 #EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/武术世界.png" http-user-agent="VLC/1.0" group-title="数字频道",武术世界
 http://live2.rxip.sc96655.com/live/wssj_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="劲爆体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png" http-user-agent="VLC/1.0" group-title="数字频道",劲爆体育
+#EXTINF:-1 tvg-name="劲爆体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/劲爆体育.png" http-user-agent="VLC/1.0" group-title="数字频道",劲爆体育
 http://live2.rxip.sc96655.com/live/lqhxjcHDH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 #EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/财富天下.png" http-user-agent="VLC/1.0" group-title="数字频道",财富天下
 http://live2.rxip.sc96655.com/live/cftx_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
@@ -171,7 +171,7 @@ http://live2.rxip.sc96655.com/live/fztx_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 http://live2.rxip.sc96655.com/live/shssH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 #EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四海钓鱼.png" http-user-agent="VLC/1.0" group-title="数字频道",四海钓鱼
 http://live2.rxip.sc96655.com/live/shdy_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-#EXTINF:-1 tvg-name="天元围棋" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/%E5%A4%A9%E5%85%83%E5%9B%B4%E6%A3%8B.png" http-user-agent="VLC/1.0" group-title="数字频道",天元围棋
+#EXTINF:-1 tvg-name="天元围棋" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天元围棋.png" http-user-agent="VLC/1.0" group-title="数字频道",天元围棋
 http://live2.rxip.sc96655.com/live/tywq_2000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 #EXTINF:-1 tvg-name="新视觉" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/新视觉.png" http-user-agent="VLC/1.0" group-title="数字频道",新视觉
 http://live2.rxip.sc96655.com/live/ycxsjH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
