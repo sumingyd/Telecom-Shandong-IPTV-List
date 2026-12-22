@@ -1,4 +1,10 @@
 #EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/xml/main/epg.xml.gz"
+#EXTINF:-1 tvg-name="爱上4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/爱上4K.png" group-title="4K频道",爱上4K
+rtsp://115.153.254.117/PLTV/88888888/224/3221227025/86502164.smil
+#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4K.png" group-title="4K频道",CCTV-4K
+rtsp://115.153.232.70:554/PLTV/88888888/224/3221227264/121457958.smil
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16五环.png" group-title="4K频道",CCTV16-4K
+rtsp://115.153.232.124:554/PLTV/88888888/224/3221227266/122339613.smi
 #EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="4K频道",北京卫视4K-50帧
 rtsp://115.153.232.73/PLTV/88888888/224/3221227250/119886708.smil
 #EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="4K频道",北京卫视4K-25帧
@@ -29,8 +35,6 @@ rtsp://115.153.247.80/PLTV/88888888/224/3221227298/137019152.smil
 rtsp://115.153.247.80/PLTV/88888888/224/3221227300/137019095.smil
 #EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="4K频道",贵州卫视4K
 rtsp://115.153.247.80/PLTV/88888888/224/3221227296/137019050.smil
-#EXTINF:-1 tvg-name="爱上4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/爱上4K.png" group-title="4K频道",爱上4K
-rtsp://115.153.254.117/PLTV/88888888/224/3221227025/86502164.smil
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV1.png" group-title="央视频道",CCTV1
 rtsp://115.153.254.117/PLTV/88888888/224/3221225699/iptv8040.smil
 #EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV2.png" group-title="央视频道",CCTV2
