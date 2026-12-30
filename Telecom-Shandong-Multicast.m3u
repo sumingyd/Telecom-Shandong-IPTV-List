@@ -189,7 +189,7 @@ http://192.168.50.18:20231/rtp/239.21.2.129:5002?fcc=150.138.8.132:8027
 http://192.168.50.18:20231/rtp/239.21.2.159:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/游戏风云.png" group-title="🎬 特色频道" tvg-chno="316" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00002024/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",游戏风云
 http://192.168.50.18:20231/rtp/239.21.2.107:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/生活时尚.png" group-title="🎬 特色频道" tvg-chno="317" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00002019/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",生活时尚
+#EXTINF:-1 tvg-id="智力体育" tvg-name="智力体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/智力体育.png" group-title="🎬 特色频道" tvg-chno="317" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00002019/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",智力体育
 http://192.168.50.18:20231/rtp/239.21.2.103:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/动漫秀场.png" group-title="🎬 特色频道" tvg-chno="318" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00002000/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",动漫秀场
 http://192.168.50.18:20231/rtp/239.21.2.92:5002?fcc=150.138.8.132:8027
