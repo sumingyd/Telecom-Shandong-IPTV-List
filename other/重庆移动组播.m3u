@@ -1,0 +1,257 @@
+#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/xml/main/epg.xml.gz"
+#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4K.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111130/1.m3u8?channel-id=ystenlive&Contentid=100000000100111130&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="4K频道",CCTV4K
+udp/239.253.112.72:9000
+#EXTINF:-1 tvg-name="多彩文体4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/多彩文体4K.png" group-title="4K频道",多彩文体4K
+udp/239.253.112.103:9000
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="4K频道",北京卫视4K-50P
+udp/239.253.112.92:9000
+#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视4K.png" group-title="4K频道",东方卫视4K
+udp/239.253.112.133:9000
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视4K.png" group-title="4K频道",广东卫视4K
+udp/239.253.112.99:9000
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视4K.png" group-title="4K频道",深圳卫视4K
+udp/239.253.112.98:9000
+#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="4K频道",江苏卫视4K
+udp/239.253.112.131:9000
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视4K.png" group-title="4K频道",山东卫视4K
+udp/239.253.112.135:9000
+#EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视4K.png" group-title="4K频道",浙江卫视4K
+udp/239.253.112.132:9000
+#EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视4K.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111130/1.m3u8?channel-id=ystenlive&Contentid=400000000100111130&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="4K频道",湖南卫视4K
+udp/239.253.112.130:9000
+#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视4K.png" group-title="4K频道",四川卫视4K
+udp/239.253.112.134:9000
+#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视4K.png" group-title="4K频道",重庆卫视4K
+udp/239.253.112.138:9000
+#EXTINF:-1 tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视4K.png" group-title="4K频道",天津卫视4K
+udp/239.253.112.140:9000
+#EXTINF:-1 tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="4K频道",辽宁卫视4K
+udp/239.253.112.137:9000
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="4K频道",江西卫视4K
+udp/239.253.112.139:9000
+#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="4K频道",贵州卫视4K
+udp/239.253.112.136:9000
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV1.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111001/1.m3u8?channel-id=ystenlive&Contentid=400000000100111001&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV1
+udp/239.253.112.17:9000
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV2.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111002/1.m3u8?channel-id=ystenlive&Contentid=400000000100111002&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV2
+udp/239.253.112.18:9000
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV3.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111057/1.m3u8?channel-id=ystenlive&Contentid=400000000100111057&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV3
+udp/239.253.112.19:9000
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111003/1.m3u8?channel-id=ystenlive&Contentid=400000000100111003&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV4
+udp/239.253.112.20:9000
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111058/1.m3u8?channel-id=ystenlive&Contentid=400000000100111058&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV5
+udp/239.253.112.21:9000
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV5%2B.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111061/1.m3u8?channel-id=ystenlive&Contentid=400000000100111061&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV5+
+udp/239.253.112.73:9000
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV6.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111059/1.m3u8?channel-id=ystenlive&Contentid=400000000100111059&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV6
+udp/239.253.112.22:9000
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV7.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111004/1.m3u8?channel-id=ystenlive&Contentid=400000000100111004&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV7
+udp/239.253.112.23:9000
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV8.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111060/1.m3u8?channel-id=ystenlive&Contentid=400000000100111060&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV8
+udp/239.253.112.24:9000
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV9.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111005/1.m3u8?channel-id=ystenlive&Contentid=400000000100111005&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV9
+udp/239.253.112.25:9000
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV10.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111006/1.m3u8?channel-id=ystenlive&Contentid=400000000100111006&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV10
+udp/239.253.112.26:9000
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV11.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111007/1.m3u8?channel-id=ystenlive&Contentid=400000000100111007&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV11
+udp/239.253.112.10:9000
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV12.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111008/1.m3u8?channel-id=ystenlive&Contentid=400000000100111008&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV12
+udp/239.253.112.27:9000
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV13.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111009/1.m3u8?channel-id=ystenlive&Contentid=400000000100111009&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV13
+udp/239.253.112.13:9000
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV14.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111010/1.m3u8?channel-id=ystenlive&Contentid=400000000100111010&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV14
+udp/239.253.112.29:9000
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV15.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111011/1.m3u8?channel-id=ystenlive&Contentid=400000000100111011&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV15
+udp/239.253.112.12:9000
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16五环.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111092/1.m3u8?channel-id=ystenlive&Contentid=100000000100111092&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV16
+http://39.135.74.10:80/000000001666/100000000100111092/1.m3u8?channel-id=ystenlive&Contentid=100000000100111092&livemode=1&stbId=3
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV17.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111012/1.m3u8?channel-id=ystenlive&Contentid=400000000100111012&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="央视频道",CCTV17
+udp/239.253.112.14:9000
+#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV高尔夫网球.png" group-title="央视频道",CCTV高尔夫网球
+udp/239.253.112.88:9000
+#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV央视台球.png" group-title="央视频道",CCTV央视台球
+udp/239.253.112.187:9000
+#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV高尔夫网球.png" group-title="央视频道",CCTV高尔夫网球
+udp/239.253.112.190:9000
+#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/凤凰中文.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111124/1.m3u8?channel-id=ystenlive&Contentid=100000000100111124&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="港台频道",凤凰中文
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111124/1.m3u8?channel-id=ystenlive&Contentid=100000000100111124&livemode=1
+#EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/凤凰香港.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111125/1.m3u8?channel-id=ystenlive&Contentid=100000000100111125&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="港台频道",凤凰香港
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111125/1.m3u8?channel-id=ystenlive&Contentid=100000000100111125&livemode=1
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/凤凰资讯.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111126/1.m3u8?channel-id=ystenlive&Contentid=100000000100111126&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="港台频道",凤凰资讯
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111126/1.m3u8?channel-id=ystenlive&Contentid=100000000100111126&livemode=1
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111030/1.m3u8?channel-id=ystenlive&Contentid=400000000100111030&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",北京卫视
+udp/239.253.112.40:9000
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111028/1.m3u8?channel-id=ystenlive&Contentid=400000000100111028&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",东方卫视
+udp/239.253.112.38:9000
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111048/1.m3u8?channel-id=ystenlive&Contentid=400000000100111048&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",广东卫视
+udp/239.253.112.59:9000
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111029/1.m3u8?channel-id=ystenlive&Contentid=400000000100111029&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",深圳卫视
+udp/239.253.112.39:9000
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111026/1.m3u8?channel-id=ystenlive&Contentid=400000000100111026&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",江苏卫视
+udp/239.253.112.36:9000
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111031/1.m3u8?channel-id=ystenlive&Contentid=400000000100111031&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",山东卫视
+udp/239.253.112.41:9000
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111027/1.m3u8?channel-id=ystenlive&Contentid=400000000100111027&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",浙江卫视
+udp/239.253.112.37:9000
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111047/1.m3u8?channel-id=ystenlive&Contentid=400000000100111047&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",湖南卫视
+udp/239.253.112.58:9000
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111034/1.m3u8?channel-id=ystenlive&Contentid=400000000100111034&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",四川卫视
+udp/239.253.112.44:9000
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111013/1.m3u8?channel-id=ystenlive&Contentid=400000000100111013&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",重庆卫视
+udp/239.253.112.1:9000
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111032/1.m3u8?channel-id=ystenlive&Contentid=400000000100111032&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",天津卫视
+udp/239.253.112.42:9000
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111045/1.m3u8?channel-id=ystenlive&Contentid=400000000100111045&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",辽宁卫视
+udp/239.253.112.56:9000
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111040/1.m3u8?channel-id=ystenlive&Contentid=400000000100111040&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",江西卫视
+udp/239.253.112.80:9000
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111033/1.m3u8?channel-id=ystenlive&Contentid=400000000100111033&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",贵州卫视
+udp/239.253.112.43:9000
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/黑龙江卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111037/1.m3u8?channel-id=ystenlive&Contentid=400000000100111037&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",黑龙江卫视
+udp/239.253.112.47:9000
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/安徽卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111038/1.m3u8?channel-id=ystenlive&Contentid=400000000100111038&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",安徽卫视
+udp/239.253.112.48:9000
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖北卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111041/1.m3u8?channel-id=ystenlive&Contentid=400000000100111041&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",湖北卫视
+udp/239.253.112.51:9000
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东南卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111044/1.m3u8?channel-id=ystenlive&Contentid=400000000100111044&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",东南卫视
+udp/239.253.112.54:9000
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/河北卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111050/1.m3u8?channel-id=ystenlive&Contentid=400000000100111050&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",河北卫视
+udp/239.253.112.61:9000
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/甘肃卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111052/1.m3u8?channel-id=ystenlive&Contentid=400000000100111052&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",甘肃卫视
+udp/239.253.112.93:9000
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/河南卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111049/1.m3u8?channel-id=ystenlive&Contentid=400000000100111049&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",河南卫视
+udp/239.253.112.97:9000
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/新疆卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111054/1.m3u8?channel-id=ystenlive&Contentid=400000000100111054&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",新疆卫视
+udp/239.253.112.100:9000
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/宁夏卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111051/1.m3u8?channel-id=ystenlive&Contentid=400000000100111051&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",宁夏卫视
+udp/239.253.112.128:9000
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/西藏卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111055/1.m3u8?channel-id=ystenlive&Contentid=400000000100111055&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",西藏卫视
+udp/239.253.112.160:9000
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/兵团卫视.png" catchup="default" catchup-source="http://39.135.74.10:80/000000001666/1000000005000266005/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266005&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",兵团卫视
+udp/239.253.112.161:9000
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/陕西卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111043/1.m3u8?channel-id=ystenlive&Contentid=400000000100111043&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",陕西卫视
+udp/239.253.112.227:9000
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/吉林卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111056/1.m3u8?channel-id=ystenlive&Contentid=400000000100111056&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",吉林卫视
+udp/239.253.112.246:9000
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广西卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111036/1.m3u8?channel-id=ystenlive&Contentid=400000000100111036&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",广西卫视
+udp/239.253.112.126:9000
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/青海卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111053/1.m3u8?channel-id=ystenlive&Contentid=400000000100111053&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",青海卫视
+udp/239.253.112.127:9000
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/内蒙古卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111046/1.m3u8?channel-id=ystenlive&Contentid=400000000100111046&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",内蒙古卫视
+udp/239.253.112.228:9000
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/云南卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111035/1.m3u8?channel-id=ystenlive&Contentid=400000000100111035&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",云南卫视标清
+udp/239.253.112.45:9000
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山西卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111039/1.m3u8?channel-id=ystenlive&Contentid=400000000100111039&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",山西卫视标清
+udp/239.253.112.49:9000
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海南卫视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111042/1.m3u8?channel-id=ystenlive&Contentid=400000000100111042&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="卫视频道",海南卫视标清
+udp/239.253.112.52:9000
+#EXTINF:-1 tvg-name="汽摩" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/汽摩.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111022/1.m3u8?channel-id=ystenlive&Contentid=400000000100111022&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="重庆频道",汽摩
+udp/239.253.112.11:9000
+#EXTINF:-1 tvg-name="重庆移动" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆移动.png" group-title="重庆频道",重庆移动
+udp/239.253.112.16:9000
+#EXTINF:-1 tvg-name="重庆新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆新闻.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111014/1.m3u8?channel-id=ystenlive&Contentid=400000000100111014&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="重庆频道",重庆新闻
+udp/239.253.112.2:9000
+#EXTINF:-1 tvg-name="重庆少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆少儿.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111020/1.m3u8?channel-id=ystenlive&Contentid=400000000100111020&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="重庆频道",重庆少儿
+udp/239.253.112.8:9000
+#EXTINF:-1 tvg-name="重庆红叶" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆红叶.png" group-title="重庆频道",重庆红叶
+udp/239.253.112.9:9000
+#EXTINF:-1 tvg-name="重庆影视剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆影视剧.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111015/1.m3u8?channel-id=ystenlive&Contentid=400000000100111015&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="重庆频道",重庆影视剧
+udp/239.253.112.3:9000
+#EXTINF:-1 tvg-name="重庆新农村" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆新农村.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111019/1.m3u8?channel-id=ystenlive&Contentid=400000000100111019&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="重庆频道",重庆新农村
+udp/239.253.112.7:9000
+#EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆社会与法.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111016/1.m3u8?channel-id=ystenlive&Contentid=400000000100111016&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="重庆频道",重庆社会与法
+udp/239.253.112.4:9000
+#EXTINF:-1 tvg-name="重庆红岩文化" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆红岩文化.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111017/1.m3u8?channel-id=ystenlive&Contentid=400000000100111017&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="重庆频道",重庆红岩文化
+udp/239.253.112.5:9000
+#EXTINF:-1 tvg-name="重庆文体娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆文体娱乐.png" group-title="重庆频道",重庆文体娱乐
+udp/239.253.112.6:9000
+#EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/求索纪录.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111068/1.m3u8?channel-id=ystenlive&Contentid=400000000100111068&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",求索纪录
+udp/239.253.112.87:9000
+#EXTINF:-1 tvg-name="精彩影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/精彩影视.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111067/1.m3u8?channel-id=ystenlive&Contentid=400000000100111067&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",精彩影视
+udp/239.253.112.86:9000
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金鹰卡通.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111073/1.m3u8?channel-id=ystenlive&Contentid=400000000100111073&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",金鹰卡通标清
+udp/239.253.112.66:9000
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/快乐垂钓.png" group-title="数字频道",快乐垂钓
+udp/239.253.112.102:9000
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/嘉佳卡通.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111072/1.m3u8?channel-id=ystenlive&Contentid=400000000100111072&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",嘉佳卡通标清
+udp/239.253.112.67:9000
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/卡酷少儿.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111066/1.m3u8?channel-id=ystenlive&Contentid=400000000100111066&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",卡酷少儿标清
+udp/239.253.112.85:9000
+#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方财经.png" group-title="数字频道",东方财经
+udp/239.253.112.107:9000
+#EXTINF:-1 tvg-name="法治天地" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/法治天地.png" group-title="数字频道",法治天地
+udp/239.253.112.108:9000
+#EXTINF:-1 tvg-name="金色学堂" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/金色学堂.png" group-title="数字频道",金色学堂
+udp/239.253.112.109:9000
+#EXTINF:-1 tvg-name="乐游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/乐游.png" group-title="数字频道",乐游
+udp/239.253.112.110:9000
+#EXTINF:-1 tvg-name="梨园" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/梨园频道.png" group-title="数字频道",梨园频道
+udp/239.253.112.112:9000
+#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/生活时尚.png" group-title="数字频道",生活时尚
+udp/239.253.112.105:9000
+#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/游戏风云.png" group-title="数字频道",游戏风云
+udp/239.253.112.106:9000
+#EXTINF:-1 tvg-name="中学生" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/中学生.png" group-title="数字频道",中学生标清
+udp/239.253.112.96:9000
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩广场舞.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111111/1.m3u8?channel-id=ystenlive&Contentid=100000000100111111&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",睛彩广场舞
+udp/239.253.112.247:9000
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩竞技.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111094/1.m3u8?channel-id=ystenlive&Contentid=100000000100111094&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",睛彩竞技
+udp/239.253.112.248:9000
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩篮球.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111093/1.m3u8?channel-id=ystenlive&Contentid=100000000100111093&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",睛彩篮球
+udp/239.253.112.249:9000
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/睛彩青少.png" catchup="default" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111101/1.m3u8?channel-id=ystenlive&Contentid=100000000100111101&livemode=4&starttime=${(b)yyyyMMdd'T'HHmmss'.00Z'}&endtime=${(e)yyyyMMdd'T'HHmmss'.00Z'}" group-title="数字频道",睛彩青少
+udp/239.253.112.250:9000
+#EXTINF:-1 tvg-name="星影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV星影.png" group-title="IPTV频道",星影
+udp/239.253.112.196:9000
+#EXTINF:-1 tvg-name="地理" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV地理.png" group-title="IPTV频道",地理
+udp/239.253.112.172:9000
+#EXTINF:-1 tvg-name="武术" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/武术世界.png" group-title="IPTV频道",武术
+udp/239.253.112.189:9000
+#EXTINF:-1 tvg-name="足球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV足球.png" group-title="IPTV频道",足球
+udp/239.253.112.191:9000
+#EXTINF:-1 tvg-name="动画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV动画.png" group-title="IPTV频道",动画
+udp/239.253.112.181:9000
+#EXTINF:-1 tvg-name="光影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV光影.png" group-title="IPTV频道",光影
+udp/239.253.112.186:9000
+#EXTINF:-1 tvg-name="美妆" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV美妆.png" group-title="IPTV频道",美妆
+udp/239.253.112.173:9000
+#EXTINF:-1 tvg-name="美人" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV美人.png" group-title="IPTV频道",美人
+udp/239.253.112.174:9000
+#EXTINF:-1 tvg-name="精选" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV精选.png" group-title="IPTV频道",精选
+udp/239.253.112.175:9000
+#EXTINF:-1 tvg-name="解密" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV解密.png" group-title="IPTV频道",解密
+udp/239.253.112.176:9000
+#EXTINF:-1 tvg-name="军事" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV军事.png" group-title="IPTV频道",军事
+udp/239.253.112.177:9000
+#EXTINF:-1 tvg-name="好学生" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/好学生.png" group-title="IPTV频道",好学生
+udp/239.253.112.183:9000
+#EXTINF:-1 tvg-name="少儿动画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV少儿动画.png" group-title="IPTV频道",少儿动画
+udp/239.253.112.64:9000
+#EXTINF:-1 tvg-name="魅力时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV魅力时尚.png" group-title="IPTV频道",魅力时尚
+udp/239.253.112.68:9000
+#EXTINF:-1 tvg-name="音乐现场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV音乐现场.png" group-title="IPTV频道",音乐现场
+udp/239.253.112.171:9000
+#EXTINF:-1 tvg-name="谍战剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/谍战剧场.png" group-title="IPTV频道",谍战剧场
+udp/239.253.112.162:9000
+#EXTINF:-1 tvg-name="相声小品" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV相声小品.png" group-title="IPTV频道",相声小品
+udp/239.253.112.163:9000
+#EXTINF:-1 tvg-name="热播剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/热播剧场.png" group-title="IPTV频道",热播剧场
+udp/239.253.112.166:9000
+#EXTINF:-1 tvg-name="经典电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV经典电影.png" group-title="IPTV频道",经典电影
+udp/239.253.112.167:9000
+#EXTINF:-1 tvg-name="城市剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/城市剧场.png" group-title="IPTV频道",城市剧场
+udp/239.253.112.168:9000
+#EXTINF:-1 tvg-name="军旅剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/军旅剧场.png" group-title="IPTV频道",军旅剧场
+udp/239.253.112.169:9000
+#EXTINF:-1 tvg-name="古装剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/古装剧场.png" group-title="IPTV频道",古装剧场
+udp/239.253.112.170:9000
+#EXTINF:-1 tvg-name="武侠剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV武侠剧场.png" group-title="IPTV频道",武侠剧场
+udp/239.253.112.192:9000
+#EXTINF:-1 tvg-name="喜剧影院" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV喜剧影院.png" group-title="IPTV频道",喜剧影院
+udp/239.253.112.193:9000
+#EXTINF:-1 tvg-name="动作影院" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/动作影院.png" group-title="IPTV频道",动作影院
+udp/239.253.112.194:9000
+#EXTINF:-1 tvg-name="家庭影院" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/家庭影院.png" group-title="IPTV频道",家庭影院
+udp/239.253.112.195:9000
+#EXTINF:-1 tvg-name="IPTV野外" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/IPTV野外.png" group-title="IPTV频道",IPTV野外
+udp/239.253.112.164:9000
